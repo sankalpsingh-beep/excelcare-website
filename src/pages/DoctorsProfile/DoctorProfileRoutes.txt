@@ -1,0 +1,16 @@
+// Add these routes inside your <Routes> block.
+import DrPrashanthJainKProfile from "./pages/doctors/DrPrashanthJainKProfile";
+import DrAshwiniGTProfile from "./pages/doctors/DrAshwiniGTProfile";
+import DrSujayBRProfile from "./pages/doctors/DrSujayBRProfile";
+import DrGurunathreddyBProfile from "./pages/doctors/DrGurunathreddyBProfile";
+import DrLakshmiShantharamProfile from "./pages/doctors/DrLakshmiShantharamProfile";
+import ArunGunavardhananProfile from "./pages/doctors/ArunGunavardhananProfile";
+import DrRameshRanganathanProfile from "./pages/doctors/DrRameshRanganathanProfile";
+
+<Route path="/doctors/dr-prashanth-jain-k" element={<DrPrashanthJainKProfile />} />
+<Route path="/doctors/dr-ashwini-gt" element={<DrAshwiniGTProfile />} />
+<Route path="/doctors/dr-sujay-b-r" element={<DrSujayBRProfile />} />
+<Route path="/doctors/dr-gurunathreddy-b" element={<DrGurunathreddyBProfile />} />
+<Route path="/doctors/dr-lakshmi-shantharam" element={<DrLakshmiShantharamProfile />} />
+<Route path="/doctors/arun-gunavardhanan" element={<ArunGunavardhananProfile />} />
+<Route path="/doctors/dr-ramesh-ranganathan" element={<DrRameshRanganathanProfile />} />
