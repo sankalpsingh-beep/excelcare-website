@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { CalendarDays, CheckCircle2, Clock, Phone, UserRound } from "lucide-react";
-import ContactFooter from "../components/home/ContactFooter";
+import ContactFooter from "../../components/home/ContactFooter";
 import {
   addLead,
   DOCTORS_BY_SPECIALITY,
@@ -212,3 +212,4 @@ export default function BookAppointment() {
     </>
   );
 }
+
