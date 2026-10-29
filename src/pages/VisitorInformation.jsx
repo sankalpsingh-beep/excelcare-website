@@ -15,9 +15,10 @@ import {
 import Navbar from "../components/layout/Navbar";
 import ContactFooter from "../components/home/ContactFooter";
 
-import visitorHero from "../assets/images/Visitor/visitor-hero.jpg";
-import visitorFamily from "../assets/images/Visitor/visitor-family.jpg";
-import visitorSanitize from "../assets/images/Visitor/visitor-sanitize.jpg";
+
+import visitorHero from "../assets/images/visitor/visitor-hero.jpg";
+import visitorFamily from "../assets/images/visitor/visitor-family.jpg";
+import visitorSanitize from "../assets/images/visitor/visitor-sanitize.jpg";
 
 const visitorGuidelines = [
   {

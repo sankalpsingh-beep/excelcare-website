@@ -5,13 +5,13 @@ import ContactFooter from "../../components/home/ContactFooter";
 // ─── LOCAL IMAGE IMPORTS ────────────────────────────────────────────────
 // Keep these images inside: src/assets/images/Specialities/cardiology/
 // Rename the imported file names below only if your actual asset names are different.
-import overviewImg from "../../assets/images/Specialities/cardiology/cardiology-overview.jpg";
-import conditionsImg from "../../assets/images/Specialities/cardiology/cardiology-conditions.jpg";
-import carePathwayImg from "../../assets/images/Specialities/cardiology/SCD.jpg";
-import symptomGuideImg from "../../assets/images/Specialities/cardiology/cardiology-symptoms.jpg";
-import riskCheckerBgImg from "../../assets/images/Specialities/cardiology/hero.jpg";
-import diagnosticsImg from "../../assets/images/Specialities/cardiology/cardiology-diagnostics.jpg";
-import doctorImg from "../../assets/images/Specialities/cardiology/cardiology-doctor.jpg";
+import overviewImg from "../../assets/images/Specialities/Cardiology/cardiology-overview.jpg";
+import conditionsImg from "../../assets/images/Specialities/Cardiology/cardiology-conditions.jpg";
+import carePathwayImg from "../../assets/images/Specialities/Cardiology/SCD.jpg";
+import symptomGuideImg from "../../assets/images/Specialities/Cardiology/cardiology-symptoms.jpg";
+import riskCheckerBgImg from "../../assets/images/Specialities/Cardiology/hero.jpg";
+import diagnosticsImg from "../../assets/images/Specialities/Cardiology/cardiology-diagnostics.jpg";
+import doctorImg from "../../assets/images/Specialities/Cardiology/cardiology-doctor.jpg";
 import drSureshKrishnamurthyImage from "../../assets/images/Doctors/New folder/DrSuresh Krishnamurthy Cardiology.png";
 import drDManjunathImage from "../../assets/images/Doctors/New folder/Dr Manjunath.png";
 import ctaImg from "../../assets/images/Specialities/cardiology/SCD.jpg";
