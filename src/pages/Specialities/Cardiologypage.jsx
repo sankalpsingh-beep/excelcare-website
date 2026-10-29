@@ -14,7 +14,7 @@ import diagnosticsImg from "../../assets/images/Specialities/Cardiology/cardiolo
 import doctorImg from "../../assets/images/Specialities/Cardiology/cardiology-doctor.jpg";
 import drSureshKrishnamurthyImage from "../../assets/images/Doctors/New folder/DrSuresh Krishnamurthy Cardiology.png";
 import drDManjunathImage from "../../assets/images/Doctors/New folder/Dr Manjunath.png";
-import ctaImg from "../../assets/images/Specialities/cardiology/SCD.jpg";
+import ctaImg from "../../assets/images/Specialities/Cardiology/SCD.jpg";
 import heroCardiologyVideo from "../../assets/images/Specialities/Cardiology/3cc5cf54cf55a508865efc08f97a60db.mp4";
 
 // ─── SEO ──────────────────────────────────────────────────────────────
