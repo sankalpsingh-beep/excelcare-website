@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import doctorImage from "../../assets/images/Doctors/karthik.jpg";
+import doctorImage from "../../assets/images/Doctors/karthik.JPG";
 import ContactFooter from "../../components/home/ContactFooter";
 
 // Add these ortho-specific Indian hospital images in this folder:
@@ -16,7 +16,7 @@ import kneeRevisionImage from "../../assets/images/Specialities/orthopaedics/Bes
 
 import galleryConsultationImage from "../../assets/images/Specialities/orthopaedics/ortho-condition-assessment.jpg";
 import galleryXrayImage  from "../../assets/images/Specialities/orthopaedics/knee-total-replacement.jpg";
-import galleryPhysioImage from "../../assets/images/Specialities/orthopaedics/Restoring Mobility and Enhancing Quality of Life 🦴🏃_♂️🌟.jpg";
+import galleryPhysioImage from "../../assets/images/Specialities/orthopaedics/restoring-mobility-quality-of-life.jpg";
 import galleryRecoveryImage from "../../assets/images/Specialities/orthopaedics/Discover Trusted and Best Care Senior Services at Antara Senior Care.jpg";
 
 const C = {
