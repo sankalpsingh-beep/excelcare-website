@@ -11,9 +11,9 @@ import regenerativeImg from "../../assets/images/Specialities/esmi/Recovering fr
 import premiumSuiteImg from "../../assets/images/Specialities/esmi/premium-suite.jpg";
 import drAkshayImage from "../../assets/images/Doctors/New folder/Dr Akshay Danda, Sports Medicine and Arthroscopy.png";
 import drBarathImage from "../../assets/images/Doctors/New folder/Dr Barath Suresh Orthopedics.jpeg";
-import launchImg1 from "../../assets/images/Specialities/esmi/launch/IRN01588.JPG";
+import launchImg1 from "../../assets/images/Specialities/esmi/launch/IRN01588.jpg";
 import launchImg2 from "../../assets/images/Specialities/esmi/launch/IRN01567.JPG";
-import launchImg3 from "../../assets/images/Specialities/esmi/launch/IRN01471.JPG";
+import launchImg3 from "../../assets/images/Specialities/esmi/launch/IRN01471.jpg";
 import launchImg4 from "../../assets/images/Specialities/esmi/launch/IRN01517.JPG";
 import launchImg5 from "../../assets/images/Specialities/esmi/launch/IRN01509.JPG";
 import launchImg6 from "../../assets/images/Specialities/esmi/launch/IRN01867.JPG";
