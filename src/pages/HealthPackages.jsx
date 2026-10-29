@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import ContactFooter from "../components/home/Contactfooter";
+import ContactFooter from "../components/home/ContactFooter";
 const categories = [
   "All Packages",
   "General Health",

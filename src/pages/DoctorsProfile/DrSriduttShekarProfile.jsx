@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import ContactFooter from "../../components/home/Contactfooter";
+import ContactFooter from "../../components/home/ContactFooter";
 import {
   ArrowLeft,
   ArrowRight,

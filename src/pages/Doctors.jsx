@@ -59,7 +59,7 @@ import drDManjunathImage from "../assets/images/Doctors/New folder/Dr Manjunath.
 import drUdayBhaskarImage from "../assets/images/Doctors/New folder/Dr. Uday .png";
 import nithyaIyerImage from "../assets/images/Doctors/New folder/Dr nitya.png";
 
-import ContactFooter from "../components/home/Contactfooter";
+import ContactFooter from "../components/home/ContactFooter";
 const DOCTORS_PER_PAGE = 8;
 
 const DEPARTMENTS = [

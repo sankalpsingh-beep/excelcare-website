@@ -11,7 +11,7 @@ import {
   Navigation,
 } from "lucide-react";
 
-import ContactFooter from "../components/home/Contactfooter";
+import ContactFooter from "../components/home/ContactFooter";
 const WEB3FORMS_ACCESS_KEY = "f1f99517-c478-4a03-87d8-122f1099f85c";
 
 export default function Contact() {

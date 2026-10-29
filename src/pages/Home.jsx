@@ -7,7 +7,7 @@ const QuickActionGrid = lazy(() => import("../components/home/Quickactiongrid"))
 const SpecialtiesSection = lazy(() => import("../components/home/SpecialtiesSection"));
 const ConsultantCards = lazy(() => import("../components/home/ConsultantCards"));
 const WhyChooseSection = lazy(() => import("../components/home/WhyChooseSection"));
-const PatientTestimonials = lazy(() => import("../components/home/PatientTestimonials"));
+const PatientTestimonials = lazy(() => import("../components/home/Patienttestimonials"));
 const ContactFooter = lazy(() => import("../components/home/ContactFooter"));
 
 const EXCELCARE_MAP_SHARE_URL = "https://share.google/frsubKtuZNmgHIalI";
