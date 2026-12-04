@@ -15,6 +15,16 @@ npm run dev
 
 Open the local URL printed by Vite. Run `npm run` to see the scripts actually defined in `package.json`; before submitting a change, run the available build and lint scripts (typically `npm run build` and `npm run lint`). The repository URL, production URL, and deployment procedure should be filled in by the project owner.
 
+### WhatsApp chat preview
+
+The WhatsApp backend uses Node 24 and SQLite. Copy `.env.example` to `.env`, set separate random `WHATSAPP_ADMIN_TOKEN` and `IIS_CONNECT_WEBHOOK_SECRET` values, and keep `WHATSAPP_MOCK_MODE=true`. Start `npm run server` in one terminal and `npm run dev` in another, then open `/whatsapp`. Use **Say hello**, answer the consent prompt, and follow the quick replies. The local preview uses isolated in-memory sessions; it does not store patient conversations or send WhatsApp messages. See [the WhatsApp backend guide](server/whatsapp/README.md) for API and configuration details.
+
+### Vercel deployment readiness
+
+The Vite frontend can be hosted on Vercel. `vercel.json` rewrites client-side routes to `index.html`, and both `/whatsapp` and `/whatsapp-demo` open the chatbot preview. Configure `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, and `VITE_WHATSAPP_API_BASE_URL` in Vercel; the last value must point to the separately hosted backend API and end in `/api/whatsapp`. The Supabase anon key is browser-visible by design; protect data with Supabase RLS and never use a service-role key here.
+
+The Express backend is not deployed by this Vercel static build. Do not package it as a serverless function without redesigning persistence and scheduling: it writes SQLite and lead JSON files, starts a process-local follow-up worker, and keeps preview sessions and rate limits in memory. Host it as a persistent Node service with a durable disk, set `CORS_ALLOWED_ORIGINS` to the exact website origins, and retain `WHATSAPP_MOCK_MODE=true`. Set backend-only admin/webhook secrets in that host's environment. IIS CONNECT inbound webhook and status callback contracts are still unconfirmed; do not configure live messaging or webhook delivery until the provider confirms them. The connected Vercel project's production branch must be checked in its dashboard; this repository alone cannot establish that setting.
+
 ## Project map
 
 The following paths are visible in the current project screenshots. Consult `src/App.jsx` for the actual routes and component wiring.

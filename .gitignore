@@ -30,3 +30,8 @@ dist-ssr
 
 # Build archives
 dist.zip
+
+# Local WhatsApp runtime database
+server/data/whatsapp.sqlite*
+# Local lead records may contain patient contact details.
+server/data/leads.json

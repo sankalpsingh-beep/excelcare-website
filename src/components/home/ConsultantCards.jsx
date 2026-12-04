@@ -42,6 +42,9 @@ import drVenkateshGKImage from "../../assets/images/Doctors/New folder/Dr Venkat
 import drSandhyaThumsiLImage from "../../assets/images/Doctors/New folder/Dr. Sandhya Thumsi L Pshchologist.png"; 
 import drSrinivasaSImage from "../../assets/images/Doctors/New folder/Dr srinivas.png"; 
 import drAnupamaHegdeImage from "../../assets/images/Doctors/New folder/Dr anupama.png"; 
+import drSharatDHegdeImage from "../../assets/images/Doctors/SharatD.jpeg";
+import drTusharaJaiprakashImage from "../../assets/images/Doctors/TusharaJaiprakash.jpeg";
+import drSridharImage from "../../assets/images/Doctors/SridharG.jpeg";
 import drJigyasaThakurImage from "../../assets/images/Doctors/New folder/Dr Jigyasa (1).png"; 
 import drHPCKhinchaImage from "../../assets/images/Doctors/New folder/Dr Khincha (1).png"; 
 import drLokanathDImage from "../../assets/images/Doctors/New folder/Dr loknath.png"; 
@@ -61,6 +64,7 @@ const doctorsPageOrder = [
   "Dr Gurunathreddy B", "Dr Sanjana Gopal", "Dr Darsana G", "Dr Ramesh S K", 
   "Dr Sridutt Shekar", "Dr Anupama Hegde", "Dr Akshay Dhanda", 
   "Dr Barath Suresh", "Dr Jigyasa Thakur", "Dr Sangeetha G B", "Dr Surya J", 
+  "Dr Tushara Jaiprakash", "Dr Sharat D Hegde", "Dr Sridhar G",
   "Dr Arun Gunavardhanan", "Dr Preethu P", "Dr Shobha Gudi", "Dr Ramesh T S", 
   "Nithya Iyer", "Dr Aashik Y S", 
 ]; 
@@ -104,7 +108,10 @@ const consultants = [
   { id: 38, name: "Dr Darsana G", specialty: "Pulmonology", qualifications: "MBBS, DNB Respiratory Medicine, Fellowship in Allergy and Allergen-Specific Immunotherapy", experience: "11 Years Experience", days: "By appointment", hours: "Call hospital", initials: "DG", slug: null, image: drDarsanaGImage }, 
   { id: 39, name: "Dr Preethu P", specialty: "Pulmonology", qualifications: "MBBS, DNB Respiratory Medicine, EDARM", experience: "1 Year Experience", days: "By appointment", hours: "Call hospital", initials: "PP", slug: null, image: drPreethuImage }, 
   { id: 40, name: "Dr Rashmi Agarwal", specialty: "Dermatology", qualifications: "MBBS, MD (Dermatology), FRGUHS (Paediatric Dermatology)", experience: "15 Years Experience", days: "By appointment", hours: "Call hospital", initials: "RA", slug: null, image: drRashmiAgarwalImage }, 
+  { id: 48, name: "Dr Tushara Jaiprakash", specialty: "Dermatology", qualifications: "MBBS, MD", experience: "1 Year Experience", days: "By appointment", hours: "7:00 PM – 8:30 PM", initials: "TJ", slug: "dr-tushara-jaiprakash", image: drTusharaJaiprakashImage },
   { id: 41, name: "Dr Sangeetha G B", specialty: "Internal Medicine", qualifications: "MBBS, MD (General Medicine)", experience: "4 Years Experience", days: "Monday to Saturday", hours: "11:00 AM – 1:30 PM", initials: "SG", slug: "dr-sangeetha-g-b", image: drSangeethaGBImage }, 
+  { id: 49, name: "Dr Sharat D Hegde", specialty: "Internal Medicine", qualifications: "MBBS, DNB (General Medicine)", experience: "25 Years Experience", days: "By appointment", hours: "10:00 AM – 1:00 PM", initials: "SH", slug: "dr-sharat-d-hegde", image: drSharatDHegdeImage },
+  { id: 50, name: "Dr Sridhar G", specialty: "Neurosurgery", qualifications: "MBBS, MS, MCh Neurosurgery", experience: "4.5 Years Experience", days: "By appointment", hours: "5:00 PM – 7:00 PM", initials: "SG", slug: "dr-sridhar-g", image: drSridharImage },
   { id: 42, name: "Dr Aashik Y S", specialty: "Medical Gastroenterologist and Hepatologist", qualifications: "MBBS, MD General Medicine, DNB General Medicine, DM Medical Gastroenterology", experience: "10 Years Experience", days: "By appointment", hours: "Call hospital", initials: "AY", slug: null, image: drAashikYSImage }, 
   { id: 43, name: "Dr Venkatesh G K", specialty: "Urology", qualifications: "MBBS, MS (General Surgery), MCh (Urology)", experience: "53 Years Experience", days: "By appointment", hours: "Call hospital", initials: "VG", slug: null, image: drVenkateshGKImage }, 
   { id: 44, name: "Dr Uday Bhaskar", specialty: "Urology", qualifications: "MBBS, MS, MCh (Urology), FMAS, Robotic Surgery", experience: "22 Years Experience", days: "By appointment", hours: "Call hospital", initials: "UB", slug: null, image: drUdayBhaskarImage }, 

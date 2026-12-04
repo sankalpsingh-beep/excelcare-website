@@ -330,9 +330,6 @@ function Hero() {
         </div>
       </div>
 
-      <a className="whatsapp-float" href="https://wa.me/916362496493" aria-label="Chat on WhatsApp">
-        <IcoWhatsApp size={26} />
-      </a>
     </section>
   );
 }

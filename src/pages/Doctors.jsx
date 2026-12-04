@@ -12,6 +12,9 @@ import {
 import doctorsHeroBg from "../assets/images/Doctors/Doctors Hero.jpg";
 
 import drSureshKrishnamurthyImage from "../assets/images/Doctors/New folder/suresh.jpeg";
+import drSharatDHegdeImage from "../assets/images/Doctors/SharatD.jpeg";
+import drTusharaJaiprakashImage from "../assets/images/Doctors/TusharaJaiprakash.jpeg";
+import drSridharImage from "../assets/images/Doctors/SridharG.jpeg";
 
 import drKarthickImage from "../assets/images/Doctors/New folder/Dr Karthck Hunse Orthopedics.png";
 import drSuryaImage from "../assets/images/Doctors/New folder/Dr. Surya J Radiologist.png";
@@ -747,6 +750,20 @@ const NEW_DOCTORS = [
     hasProfile: false,
   },
   {
+    id: "dr-tushara-jaiprakash",
+    title: "Dr Tushara Jaiprakash",
+    name: "Tushara Jaiprakash",
+    department: "Dermatology",
+    designation: "Consultant Dermatologist",
+    qualification: "MBBS, MD",
+    experience: 1,
+    areasOfFocus: ["Skin", "Hair", "Laser", "Aesthetics"],
+    email: "tusharajprakash@gmail.com",
+    image: drTusharaJaiprakashImage,
+    slug: "dr-tushara-jaiprakash",
+    featured: false,
+  },
+  {
     id: "dr-sangeetha-g-b",
     title: "Dr Sangeetha G B",
     name: "Sangeetha G B",
@@ -763,6 +780,54 @@ const NEW_DOCTORS = [
     ],
     slug: "dr-sangeetha-g-b",
     image: drSangeethaGBImage,
+    featured: false,
+    hasProfile: true,
+  },
+  {
+    id: "dr-sharat-d-hegde",
+    title: "Dr Sharat D Hegde",
+    name: "Sharat D Hegde",
+    department: "Internal Medicine",
+    designation: "Consultant Physician",
+    qualification: "MBBS, DNB (General Medicine)",
+    experience: 25,
+    areasOfFocus: [
+      "Diabetes",
+      "Hypertension",
+      "Thyroid disorders",
+      "Kidney-related illness",
+      "Joint-related illness",
+      "Poisoning and toxicology",
+      "Emergency care",
+    ],
+    email: "hegde.sharat@gmail.com",
+    image: drSharatDHegdeImage,
+    slug: "dr-sharat-d-hegde",
+    featured: false,
+    hasProfile: true,
+  },
+  {
+    id: "dr-sridhar-g",
+    title: "Dr Sridhar G",
+    name: "Sridhar G",
+    department: "Neurosurgery",
+    designation: "Consultant Neurosurgeon",
+    qualification: "MBBS, MS, MCh (Neurosurgery)",
+    experience: 4.5,
+    areasOfFocus: [
+      "Brain tumors and neuro-oncology",
+      "Brain and spinal trauma",
+      "Cerebrovascular disorders, aneurysms, AVMs and stroke",
+      "Spine disorders and spine surgery",
+      "Skull base and complex brain surgery",
+      "Hydrocephalus and CSF disorders",
+      "Trigeminal neuralgia and facial pain",
+      "Degenerative and compressive neurological disorders",
+      "Minimally invasive neurosurgery",
+    ],
+    email: "drsridhar93@gmail.com",
+    image: drSridharImage,
+    slug: "dr-sridhar-g",
     featured: false,
     hasProfile: true,
   },

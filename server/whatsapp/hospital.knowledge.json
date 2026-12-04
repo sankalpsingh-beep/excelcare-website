@@ -1,0 +1,62 @@
+{
+  "links": {
+    "appointment-url": "https://excelcare.in/book-appointment",
+    "diagnostic-collection-url": "https://excelcare.in/book-appointment",
+    "home-sample-collection-url": "https://excelcare.in/book-appointment",
+    "hospital-maps": "https://www.google.com/maps?cid=8905923705680600566&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF"
+  },
+  "specialities": {},
+  "doctors": [
+    { "id": "dr-suresh-krishnamurthy", "name": "Dr Suresh Krishnamurthy", "verificationStatus": "VERIFIED", "qualifications": "MD, FMMC, FRCP (Edin.), FACC (USA); American Board Certified in Internal Medicine, Adult Cardiology, Echocardiography and Nuclear Cardiology" },
+    { "id": "dr-d-manjunath", "name": "Dr D Manjunath", "verificationStatus": "VERIFIED", "qualifications": "MBBS, MD (General Medicine), DM (Cardiology)" },
+    { "id": "dr-hpc-khincha", "name": "Dr HPC Khincha", "verificationStatus": "VERIFIED", "qualifications": "FRCS (Edin), MCh (Ortho), FRCS Ed (Ortho), FASIF (Swiss)" },
+    { "id": "dr-sandeep-dixit", "name": "Dr Sandeep Dixit", "verificationStatus": "VERIFIED", "qualifications": "MBBS, D Ortho, DNB Ortho; Fellowship in Joint Replacements (Germany)" },
+    { "id": "dr-karthick-hunse", "name": "Dr Karthick Hunse", "verificationStatus": "VERIFIED", "qualifications": "MBBS, DNB (Orthopaedics), MS (Orthopaedics), Fellowship in Arthroplasty" },
+    { "id": "dr-prashanth-jain-k", "name": "Dr Prashanth Jain K", "verificationStatus": "VERIFIED", "qualifications": "MBBS, D'Ortho, MS Ortho" },
+    { "id": "dr-akshay-dhanda", "name": "Dr Akshay Dhanda", "verificationStatus": "VERIFIED", "qualifications": "MBBS, MS (Ortho), DNB (Ortho), MNAMS, FRUGHS (Sports), FIPM, FIAS (South Korea), Diploma in Football Medicine (FIFA)" },
+    { "id": "dr-barath-suresh", "name": "Dr Barath Suresh", "verificationStatus": "VERIFIED", "qualifications": "MBBS, MS Orthopaedics, FIAS, ISAKOS Affiliated Fellowship" },
+    { "id": "dr-anupama-hegde", "name": "Dr Anupama Hegde", "verificationStatus": "VERIFIED", "qualifications": "MBBS, MD" },
+    { "id": "dr-sangeetha-g-b", "name": "Dr Sangeetha G B", "verificationStatus": "VERIFIED", "qualifications": "MBBS, MD (General Medicine)" },
+    { "id": "dr-sharat-d-hegde", "name": "Dr Sharat D Hegde", "verificationStatus": "VERIFIED", "qualifications": "MBBS, DNB (General Medicine)" },
+    { "id": "dr-suma-prasanna-kumar", "name": "Dr Suma Prasanna Kumar", "verificationStatus": "VERIFIED", "qualifications": "MBBS, MRCP, MD, CCST (UK), European Diploma in Respiratory Medicine" },
+    { "id": "dr-darsana-g", "name": "Dr Darsana G", "verificationStatus": "VERIFIED", "qualifications": "MBBS, DNB Respiratory Medicine, Fellowship in Allergy and Allergen-Specific Immunotherapy" },
+    { "id": "dr-preethu-p", "name": "Dr Preethu P", "verificationStatus": "VERIFIED", "qualifications": "MBBS, DNB Respiratory Medicine, EDARM" },
+    { "id": "dr-shivakumar-s", "name": "Dr Shivakumar S", "verificationStatus": "VERIFIED", "qualifications": "MBBS, DNB General Surgery, FNB, FMAS, FALS" },
+    { "id": "dr-ashwini-gt", "name": "Dr Ashwini GT", "verificationStatus": "VERIFIED", "qualifications": "MBBS, DNB (General Surgery)" },
+    { "id": "dr-sujay-b-r", "name": "Dr Sujay B R", "verificationStatus": "VERIFIED", "qualifications": "MBBS, MS General Surgery, FMAS, FIAGES, EFIAGES, FALS" },
+    { "id": "dr-ramesh-s-k", "name": "Dr Ramesh S K", "verificationStatus": "VERIFIED", "qualifications": "MBBS, MS (General Surgery), FIAGES, FMAS, FALS (Hernia)" },
+    { "id": "dr-ramesh-t-s", "name": "Dr Ramesh T S", "verificationStatus": "VERIFIED", "qualifications": "MBBS, DNB (General Surgery), MRCS Ed. (UK), FMAS, FAIS" },
+    { "id": "dr-ramesh-ranganathan", "name": "Dr Ramesh Ranganathan", "verificationStatus": "VERIFIED", "qualifications": "DNB Neurosurgery; MBBS, Mysore Medical College, 1983 batch" },
+    { "id": "dr-sridhar-g", "name": "Dr Sridhar G", "verificationStatus": "VERIFIED", "qualifications": "MBBS, MS, MCh (Neurosurgery)" },
+    { "id": "dr-gopinath-k-s", "name": "Dr Gopinath K S", "verificationStatus": "VERIFIED", "qualifications": "MBBS, MS (Bombay), FRCS (Edin), MAMS, FICS, FAMS" },
+    { "id": "dr-shivananda-swamy", "name": "Dr Shivananda Swamy", "verificationStatus": "VERIFIED", "qualifications": "MBBS, MS, FICS, DMAS" },
+    { "id": "dr-amarendra-s", "name": "Dr Amarendra S", "verificationStatus": "VERIFIED", "qualifications": "MBBS, MS (General Surgery), MCh (Surgical Oncology)" },
+    { "id": "dr-lokanath-d", "name": "Dr Lokanath D", "verificationStatus": "VERIFIED", "qualifications": "MBBS, MD, DM" },
+    { "id": "dr-roopa-suresh", "name": "Dr Roopa Suresh", "verificationStatus": "VERIFIED", "qualifications": "MBBS with Honors, American Board Certified in Internal Medicine and Geriatric Medicine" }
+  ],
+  "specialityDoctorAssociations": {
+    "Orthopaedics": ["dr-hpc-khincha", "dr-sandeep-dixit", "dr-karthick-hunse", "dr-prashanth-jain-k", "dr-akshay-dhanda", "dr-barath-suresh"],
+    "Cardiology": ["dr-suresh-krishnamurthy", "dr-d-manjunath"],
+    "General Medicine": ["dr-anupama-hegde", "dr-sangeetha-g-b", "dr-sharat-d-hegde"],
+    "Pulmonology": ["dr-suma-prasanna-kumar", "dr-darsana-g", "dr-preethu-p"],
+    "General Surgery": ["dr-shivakumar-s", "dr-ashwini-gt", "dr-sujay-b-r", "dr-ramesh-s-k", "dr-ramesh-t-s"],
+    "Sports Medicine": ["dr-hpc-khincha", "dr-sandeep-dixit", "dr-karthick-hunse", "dr-prashanth-jain-k", "dr-akshay-dhanda", "dr-barath-suresh"],
+    "Neuro & Spine Surgery": ["dr-ramesh-ranganathan", "dr-sridhar-g"],
+    "Oncology": ["dr-gopinath-k-s", "dr-shivananda-swamy", "dr-amarendra-s", "dr-lokanath-d"],
+    "Geriatrics": ["dr-roopa-suresh"]
+  },
+  "services": {},
+  "serviceTeamAssociations": {},
+  "diagnosticTeamAssociations": {},
+  "homeServiceTeamAssociations": {},
+  "diagnostics": {},
+  "homeServices": {},
+  "contacts": {
+    "reception-phone": {
+      "name": "Reception",
+      "phone": "+919180129834",
+      "verificationStatus": "CONFIGURED"
+    }
+  },
+  "verificationStatus": "CONFIGURED"
+}

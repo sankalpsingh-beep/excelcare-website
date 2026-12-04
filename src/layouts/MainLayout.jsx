@@ -1,5 +1,6 @@
 import { Outlet, Link } from "react-router-dom";
 import Navbar from "../components/layout/Navbar";
+import FloatingWhatsApp from "../components/layout/FloatingWhatsApp";
 import {
   CalendarDays,
   Phone,
@@ -18,6 +19,7 @@ export default function MainLayout() {
       }}
     >
       <Navbar />
+      <FloatingWhatsApp />
 
       <main style={{ flex: 1 }}>
         <Outlet />

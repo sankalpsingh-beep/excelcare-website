@@ -138,6 +138,7 @@ const DOCTORS_BY_SPECIALITY = {
     NO_PREFERENCE,
     "Dr Govind Mittal",
     "Dr Rashmi Agarwal",
+    "Dr Tushara Jaiprakash",
   ],
 
   "Geriatric Medicine": [
@@ -200,6 +201,7 @@ const DOCTORS_BY_SPECIALITY = {
   Neurosurgery: [
     NO_PREFERENCE,
     "Dr Ramesh Ranganathan",
+    "Dr Sridhar G",
   ],
 
   "Anaesthesiology, Critical Care & Palliative Care": [
@@ -211,6 +213,7 @@ const DOCTORS_BY_SPECIALITY = {
     NO_PREFERENCE,
     "Dr Anupama Hegde",
     "Dr Sangeetha G B",
+    "Dr Sharat D Hegde",
   ],
 
   "Surgical Gastroenterology": [

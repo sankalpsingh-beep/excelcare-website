@@ -33,6 +33,9 @@ import GeneralSurgeryPage from "./pages/Specialities/GeneralSurgeryPage";
 import DrKarthickHunseProfile from "./pages/DoctorsProfile/DrKarthickHunseProfile";
 import DrSuryaJProfile from "./pages/DoctorsProfile/DrSuryaJProfile";
 import DrAbhijitJoshiProfile from "./pages/DoctorsProfile/DrAbhijitJoshiProfile";
+import DrTusharaJaiprakashProfile from "./pages/DoctorsProfile/DrTusharaJaiprakashProfile";
+import DrSharatDHegdeProfile from "./pages/DoctorsProfile/DrSharatDHegdeProfile";
+import DrSridharGProfile from "./pages/DoctorsProfile/DrSridharGProfile";
 import DrShivakumarSProfile from "./pages/DoctorsProfile/DrShivakumarSProfile";
 import DrPLakshmiProfile from "./pages/DoctorsProfile/DrPLakshmiProfile";
 import DrSriduttShekarProfile from "./pages/DoctorsProfile/DrSriduttShekarProfile";
@@ -64,6 +67,7 @@ import LaboratoryServicesPage from "./pages/services/LaboratoryServicesPage";
 import PharmacyPage from "./pages/services/PharmacyPage";
 import RadiologyAndImagingPage from "./pages/services/RadiologyAndImagingPage";
 import DialysisUnitPage from "./pages/services/DialysisUnitPage";
+import WhatsAppChat from "./pages/WhatsAppChat";
 
 function ProtectedRoute({ children }) {
   const [loading, setLoading] = useState(true);
@@ -126,6 +130,8 @@ function App() {
       <ScrollToTop />
 
       <Routes>
+        <Route path="/whatsapp" element={<WhatsAppChat />} />
+        <Route path="/whatsapp-demo" element={<WhatsAppChat />} />
         <Route path="/admin/login" element={<AdminLogin />} />
 
         <Route element={<MainLayout />}>
@@ -148,6 +154,9 @@ function App() {
           <Route path="/doctors/dr-karthick-hunse" element={<DrKarthickHunseProfile />} />
           <Route path="/doctors/dr-surya-j" element={<DrSuryaJProfile />} />
           <Route path="/doctors/dr-abhijit-joshi" element={<DrAbhijitJoshiProfile />} />
+          <Route path="/doctors/dr-tushara-jaiprakash" element={<DrTusharaJaiprakashProfile />} />
+          <Route path="/doctors/dr-sharat-d-hegde" element={<DrSharatDHegdeProfile />} />
+          <Route path="/doctors/dr-sridhar-g" element={<DrSridharGProfile />} />
           <Route path="/doctors/dr-shivakumar-s" element={<DrShivakumarSProfile />} />
           <Route path="/doctors/p-lakshmi" element={<DrPLakshmiProfile />} />
           <Route path="/doctors/dr-sridutt-shekar" element={<DrSriduttShekarProfile />} />

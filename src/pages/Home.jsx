@@ -735,6 +735,44 @@ export default function Home() {
           justify-content: center !important;
         }
 
+        .home-patient-support-float {
+          position: fixed;
+          right: max(22px, env(safe-area-inset-right));
+          bottom: max(22px, env(safe-area-inset-bottom));
+          z-index: 11000;
+          display: inline-flex;
+          align-items: center;
+          gap: 10px;
+          padding: 14px 19px;
+          border: 0;
+          border-radius: 999px;
+          background: #075e54;
+          color: #fff;
+          box-shadow: 0 8px 24px rgba(7, 94, 84, .28);
+          font: 700 14px Inter, sans-serif;
+          text-decoration: none;
+          transition: transform .2s ease, background .2s ease;
+        }
+
+        .home-patient-support-float:hover {
+          background: #064c45;
+          transform: translateY(-2px);
+        }
+
+        .home-patient-support-float:focus-visible {
+          outline: 3px solid #a5d9bd;
+          outline-offset: 3px;
+        }
+
+        @media (max-width: 540px) {
+          .home-patient-support-float {
+            right: 14px;
+            bottom: max(14px, env(safe-area-inset-bottom));
+            padding: 13px 16px;
+            font-size: 13px;
+          }
+        }
+
       `}</style>
 
       <div className="home-hero-scroll-safe">
@@ -779,6 +817,7 @@ export default function Home() {
       <StableLazySection minHeight={760}>
         <ContactFooter />
       </StableLazySection>
+
     </div>
   );
 }
