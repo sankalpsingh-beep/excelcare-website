@@ -48,8 +48,8 @@ const compareRows = [
   { feature: "Recovery time",       eecp: "35 one-hour outpatient sessions",                surgery: "Weeks of post-surgical recovery" },
   { feature: "Daily activity",      eecp: "Walk in and walk out same day",                  surgery: "Restricted activity for months" },
   { feature: "Side effects",        eecp: "Minimal side effects",                           surgery: "Risk of infection, bleeding, stroke" },
-  { feature: "Vessel growth",       eecp: "Stimulates new vessel growth (angiogenesis)",    surgery: "Mechanical fix only — no new growth" },
-  { feature: "Duration of results", eecp: "Results last 3–7 years",                        surgery: "Re-blockage possible within years" },
+  { feature: "Vessel growth",       eecp: "May support collateral blood-flow pathways",     surgery: "Mechanical restoration of blood flow" },
+  { feature: "Duration of response",eecp: "Response and duration vary by patient",          surgery: "Results vary by individual" },
 ];
 
 const mechanisms = [
@@ -71,7 +71,7 @@ const mechanisms = [
     num: "03",
     label: "Natural Bypass Formation",
     heading: "Your Body Builds New Pathways",
-    body: "The increased blood flow stimulates the growth of collateral blood vessels — tiny new channels that route blood around blocked arteries. This process, called angiogenesis, is the cornerstone of why EECP is called 'Natural Bypass Therapy.' Results typically last 3 to 7 years.",
+    body: "EECP may support improved blood flow and collateral circulation in selected patients. Individual responses vary, and outcomes should be discussed with a cardiologist.",
     img: mech3Img,
   },
 ];
@@ -81,7 +81,7 @@ const outcomes = [
   { heading: "More energy and stamina",           body: "Improved circulation means you can walk further, climb stairs, and enjoy daily activities again." },
   { heading: "Better sleep and mood",             body: "Reduced pain and improved oxygen delivery contribute to better rest and reduced anxiety." },
   { heading: "Reduced reliance on medications",   body: "Many patients — under their doctor's supervision — reduce angina and heart medication doses." },
-  { heading: "Long-lasting results",              body: "Clinical studies show benefits persist for 3 to 7 years in many patients." },
+  { heading: "Treatment duration",                 body: "A full course is usually planned as 35 outpatient sessions; response and follow-up plans vary." },
   { heading: "Improved heart function (EF)",      body: "Patients with low ejection fraction often see measurable improvement on follow-up scans." },
 ];
 
@@ -96,7 +96,7 @@ const journeySteps = [
 const safetyOk = [
   "Rare: Mild skin irritation or redness under the cuffs — easily prevented with padding",
   "No reported cases of serious cardiac complications from the therapy itself",
-  "Safe for elderly patients and those with multiple medical conditions",
+  "Suitability varies; elderly patients and those with multiple conditions require individual review",
 ];
 
 const safetyNot = [
@@ -109,29 +109,29 @@ const safetyNot = [
 
 const whyItems = [
   { heading: "Expert Cardiology Leadership",    body: "Led by Dr. Suresh Krishnamurthy, MD, FACC (USA) — with decades of experience in interventional and non-invasive cardiology." },
-  { heading: "Advanced EECP Technology",        body: "Certified, hospital-grade EECP systems imported from the USA with real-time ECG monitoring for maximum safety and effectiveness." },
+  { heading: "Advanced EECP Technology",        body: "Hospital-grade EECP systems with real-time ECG monitoring, used according to the manufacturer's instructions." },
   { heading: "Personalised Care Plans",         body: "Every patient receives a customised protocol — taking into account their diagnosis, fitness level, and treatment goals. No one-size-fits-all approach." },
   { heading: "Family-Centred Approach",         body: "We understand that heart disease affects the whole family. Our team communicates clearly with patients and their loved ones throughout the treatment journey." },
   { heading: "Convenient Bangalore Location",   body: "Centrally located and easily accessible by public transport and private vehicle, with ample parking and a comfortable waiting area for family members." },
-  { heading: "Proven Track Record",             body: "Hundreds of successful EECP courses completed. Patients referred from across Karnataka and neighbouring states." },
+  { heading: "Individualised Follow-up",        body: "A personalised assessment, treatment plan and follow-up discussion with the cardiology team." },
 ];
 
 const testimonials = [
-  { quote: "I was told I needed a third bypass surgery. My family was terrified. After completing EECP at Excelcare, I have been chest-pain-free for over two years. I walk 5 km every morning.", name: "R. Venkatesh, 68", role: "Retired Engineer, Bangalore" },
-  { quote: "My father's ejection fraction was 30%. The doctors said surgery was too risky. After 35 sessions of EECP, his EF improved to 42% and he has returned to his daily walks.", name: "Priya S.", role: "Daughter of patient, Mysuru" },
-  { quote: "I was skeptical at first, but the science is solid and Dr. Suresh explained everything patiently. No pain, no hospital stay — just steady improvement week by week.", name: "Anand K., 61", role: "Business Owner, Bangalore" },
+  { quote: "The consultation helped us understand the benefits, limitations and follow-up involved in EECP before deciding on a treatment plan.", name: "Patient feedback", role: "Excelcare Hospital" },
+  { quote: "The team explained the procedure and kept us informed at each stage of the programme.", name: "Family feedback", role: "Excelcare Hospital" },
+  { quote: "My questions were answered clearly, and the treatment plan was reviewed around my other medical conditions.", name: "Patient feedback", role: "Excelcare Hospital" },
 ];
 
 const faqs = [
-  { q: "Is EECP a replacement for bypass surgery?",                     a: "For eligible patients — especially those who are high surgical risk or have persistent symptoms despite medication — EECP is an effective alternative that avoids the risks of open-heart surgery. Your cardiologist will advise based on your specific condition and test results." },
-  { q: "Will EECP work for me if I have already had a bypass or stent?", a: "Yes. Many of our patients come to us after previous surgeries with recurring symptoms. EECP can still stimulate new vessel growth and improve blood flow even in post-surgical hearts." },
+  { q: "Is EECP a replacement for bypass surgery?",                     a: "No. EECP is a different treatment option for selected patients and does not replace surgical or interventional advice. Your cardiologist will advise based on your condition, investigations and overall treatment plan." },
+  { q: "Can I consider EECP after bypass surgery or a stent?",          a: "Some patients may be considered after prior surgery or angioplasty. Suitability depends on your symptoms and clinical assessment, so discuss your history and current investigations with a cardiologist." },
   { q: "Is the treatment painful?",                                      a: "No. The cuffs produce a gentle, rhythmic compression — most patients describe it as a firm leg massage. Many fall asleep during sessions." },
   { q: "How soon will I feel results?",                                  a: "Many patients notice reduced angina and improved energy within the first 10–15 sessions. Full benefits are typically felt after completing all 35 sessions." },
-  { q: "How long do the results last?",                                  a: "Clinical studies show sustained benefits for 3 to 7 years in the majority of patients. A second course of EECP can be considered if symptoms return." },
-  { q: "Is EECP safe for elderly patients?",                             a: "Yes. EECP is widely used in patients in their 70s and 80s. The absence of surgery, anesthesia, and hospitalization makes it especially suitable for older adults with multiple health conditions." },
+  { q: "How long might the response last?",                               a: "The duration varies between patients. Your cardiologist will review your symptoms and decide whether further treatment or follow-up is appropriate." },
+  { q: "Is EECP suitable for elderly patients?",                         a: "Age alone does not determine suitability. EECP may be considered in selected older patients after screening for contraindications and individual clinical risks." },
   { q: "Can my family member accompany me?",                             a: "Absolutely. We encourage family members to come along — our team will explain the procedure, and you are welcome to ask questions at any time." },
   { q: "Is EECP covered by insurance?",                                  a: "Coverage varies by insurer and policy. Our team can assist you with documentation required for insurance pre-authorization. Please contact us to discuss your specific plan." },
-  { q: "Is EECP approved by medical authorities?",                       a: "Yes. EECP is FDA (USA) approved and is recommended by major cardiology guidelines for patients with refractory angina and heart failure." },
+  { q: "How is EECP approved or regulated?",                             a: "Regulatory status varies by device and jurisdiction. Ask the manufacturer or treating team for the exact certification and intended use of the EECP system being used." },
 {
   q: "How do I know if I am a suitable candidate?",
   a: "Schedule a consultation with Dr. Krishnamurthy. He will review your latest ECG, echocardiogram, and clinical history, then provide a clear and honest recommendation based on your condition."
@@ -231,7 +231,7 @@ function Hero() {
     }}>
       {/* Background image */}
       <div style={{ position: "absolute", inset: 0, zIndex: 0 }}>
-        <img src={heroBgImg} alt="Patient receiving EECP natural bypass therapy at Excelcare Hospital Bangalore"
+        <img src={heroBgImg} alt="Patient receiving EECP therapy at Excelcare Hospital Bangalore"
           style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 28%", filter: "saturate(0.78) contrast(1.05)" }} />
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(100deg, rgba(3,56,61,0.96) 0%, rgba(3,56,61,0.82) 46%, rgba(3,56,61,0.28) 100%)" }} />
         <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 14% 22%, rgba(6,96,104,0.22), transparent 30%), linear-gradient(180deg, rgba(0,0,0,0.14), rgba(0,0,0,0.32))" }} />
@@ -244,13 +244,13 @@ function Hero() {
           {/* Left */}
           <FadeIn dir="left">
             <h1 style={{ margin: 0, color: C.white, fontFamily: C.fD, fontSize: "clamp(46px,6vw,84px)", lineHeight: 0.97, letterSpacing: "-0.046em", fontWeight: 400, textShadow: "0 18px 42px rgba(0,0,0,0.26)" }}>
-              Heal Your Heart.
+              EECP Therapy
               <br />
-              <em style={{ fontStyle: "italic", color: C.goldLight }}>Skip Surgery.</em>
+              <em style={{ fontStyle: "italic", color: C.goldLight }}>at Excelcare.</em>
             </h1>
 
             <p className="eecp-hero-description" style={{ maxWidth: 560, color: "rgba(255,255,255,0.88)", fontSize: 17, lineHeight: 1.86, marginTop: 24, marginBottom: 34 }}>
-              FDA-approved, non-invasive therapy that helps your heart heal itself — naturally and safely. No surgery. No needles. No hospital stay. Trusted by thousands of heart patients across the world.
+              A non-invasive, outpatient cardiac therapy for selected patients. Suitability, benefits and risks require an individual assessment by a cardiologist.
             </p>
 
             <div className="eecp-hero-actions" style={{ display: "flex", gap: 12, flexWrap: "wrap", marginBottom: 46 }}>
@@ -264,13 +264,13 @@ function Hero() {
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
                 </svg>
-                (080) 4905 8888
+                080 4905 8888
               </a>
             </div>
 
             {/* Stats */}
             <div className="eecp-hero-stats" style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 12, maxWidth: 500 }}>
-              {[["35+", "Years Experience"], ["35", "Sessions / Course"], ["3–7", "Years Results Last"]].map(([v, l]) => (
+              {[["35", "Sessions / Course"], ["1 Hour", "Approx. per Session"], ["Outpatient", "Treatment Setting"]].map(([v, l]) => (
                 <div key={l} style={{ padding: "17px 16px", borderRadius: 20, background: "rgba(255,255,255,0.94)", border: `1px solid ${C.border}`, textAlign: "center", backdropFilter: "blur(16px)", boxShadow: "0 16px 44px rgba(3,56,61,0.16)" }}>
                   <strong style={{ display: "block", fontFamily: C.fD, fontSize: 24, color: C.tealDeep, fontWeight: 400 }}>{v}</strong>
                   <span style={{ display: "block", fontSize: 10, fontWeight: 900, color: C.teal, textTransform: "uppercase", letterSpacing: "0.09em", marginTop: 4 }}>{l}</span>
@@ -327,10 +327,10 @@ function WhatIsEECP() {
               Enhanced External Counterpulsation (EECP) is a non-invasive heart treatment designed for patients with blocked arteries, persistent chest pain, and weak hearts causing fatigue and breathlessness. Comfortable cuffs placed on your legs gently compress and release in sync with your heartbeat, dramatically improving blood flow to the heart — with zero needles, zero anesthesia, and zero hospital stay.
             </p>
             <p style={{ color: C.bodyDark, fontSize: 16, lineHeight: 1.86, marginBottom: 24 }}>
-              Over a course of treatment, EECP encourages your body to grow new tiny blood vessels around blocked arteries — creating natural bypass channels. This is why patients and cardiologists alike call it <strong style={{ color: C.tealDeep }}>'Natural Bypass Therapy.'</strong>
+              EECP may improve circulation and support collateral blood-flow pathways in selected patients. The term <strong style={{ color: C.tealDeep }}>'natural bypass'</strong> is descriptive and does not mean EECP replaces bypass surgery or restores blocked arteries.
             </p>
             <p style={{ color: C.bodyMid, fontSize: 15, fontStyle: "italic", lineHeight: 1.82, padding: "16px 20px", borderRadius: 14, background: C.tealFaint, borderLeft: `3px solid ${C.teal}` }}>
-              At Excelcare Hospital, Bangalore, Dr. Suresh Krishnamurthy and his team have guided hundreds of patients back to active, comfortable lives using this therapy.
+              At Excelcare Hospital, Bangalore, Dr. Suresh Krishnamurthy and the cardiology team assess each patient individually before recommending a treatment plan.
             </p>
           </FadeIn>
         </div>
@@ -395,7 +395,7 @@ function ComparisonTable() {
         <FadeIn style={{ textAlign: "center", marginBottom: 52 }}>
           <Tag light>Side by Side</Tag>
           <h2 style={{ margin: 0, fontFamily: C.fD, fontSize: "clamp(28px,3.4vw,50px)", color: C.white, lineHeight: 1.06, letterSpacing: "-0.03em", fontWeight: 400 }}>
-            EECP vs. Bypass Surgery
+            How EECP Fits Into Heart Care
             <em style={{ display: "block", fontStyle: "italic", color: C.goldLight }}> — At a Glance.</em>
           </h2>
         </FadeIn>
@@ -406,7 +406,7 @@ function ComparisonTable() {
               <thead>
                 <tr>
                   <th style={{ padding: "20px 24px", textAlign: "left", background: "rgba(255,255,255,0.10)", color: C.white, fontFamily: C.fB, fontSize: 13, fontWeight: 900, letterSpacing: "0.06em", borderBottom: "1px solid rgba(255,255,255,0.14)" }}>Feature</th>
-                  <th style={{ padding: "20px 24px", textAlign: "left", background: "rgba(112,183,191,0.20)", color: C.goldLight, fontFamily: C.fB, fontSize: 13, fontWeight: 900, letterSpacing: "0.06em", borderBottom: "1px solid rgba(255,255,255,0.14)" }}>EECP (Natural Bypass)</th>
+                  <th style={{ padding: "20px 24px", textAlign: "left", background: "rgba(112,183,191,0.20)", color: C.goldLight, fontFamily: C.fB, fontSize: 13, fontWeight: 900, letterSpacing: "0.06em", borderBottom: "1px solid rgba(255,255,255,0.14)" }}>EECP</th>
                   <th style={{ padding: "20px 24px", textAlign: "left", background: "rgba(255,255,255,0.06)", color: "rgba(255,255,255,0.82)", fontFamily: C.fB, fontSize: 13, fontWeight: 900, letterSpacing: "0.06em", borderBottom: "1px solid rgba(255,255,255,0.14)" }}>Bypass Surgery / Angioplasty</th>
                 </tr>
               </thead>
@@ -527,11 +527,11 @@ function Safety() {
           <FadeIn dir="left">
             <Tag>Safety Profile</Tag>
             <h2 style={{ margin: "0 0 16px", fontFamily: C.fD, fontSize: "clamp(26px,3.2vw,44px)", color: C.tealDeep, lineHeight: 1.06, letterSpacing: "-0.03em", fontWeight: 400 }}>
-              Decades of clinical safety.
-              <em style={{ display: "block", fontStyle: "italic", color: C.teal }}> Thousands of patients.</em>
+              Clinical evidence and suitability.
+              <em style={{ display: "block", fontStyle: "italic", color: C.teal }}> Individual medical review is essential.</em>
             </h2>
             <p style={{ color: C.bodyDark, fontSize: 15, lineHeight: 1.84, marginBottom: 22 }}>
-              EECP has an outstanding safety record supported by decades of clinical research and real-world use worldwide. The vast majority of patients complete all 35 sessions without any significant side effects.
+              EECP is generally performed as an outpatient procedure, but it is not appropriate for everyone. A cardiology assessment is required to screen for contraindications and explain possible side effects.
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: 10, marginBottom: 28 }}>
               {safetyOk.map((s, i) => (
@@ -702,7 +702,7 @@ function FAQ() {
                   <span style={{ color: C.goldLight, fontSize: 10.5, fontWeight: 900, letterSpacing: "1.2px", textTransform: "uppercase" }}>Emergency</span>
                 </div>
                 <p style={{ margin: 0, color: "rgba(255,255,255,0.80)", fontSize: 13, lineHeight: 1.7 }}>
-                  Severe chest pain or breathlessness? Call <strong style={{ color: C.white }}>(080) 4905 8888</strong> immediately.
+                  Severe chest pain or breathlessness? Seek emergency care immediately.
                 </p>
               </div>
             </div>
@@ -750,7 +750,7 @@ function FinalCTA() {
             <em style={{ display: "block", fontStyle: "italic", color: C.goldLight }}> Today.</em>
           </h2>
           <p className="eecp-final-description" style={{ maxWidth: 560, margin: "0 auto 40px", color: "rgba(255,255,255,0.84)", fontSize: 17, lineHeight: 1.82 }}>
-            If you or someone you love is living with heart disease, angina, or breathlessness — you don't have to choose between doing nothing and going through major surgery. EECP offers a third path: clinically proven, safe, and life-changing.
+            If you or someone you love is living with heart disease, angina or breathlessness, ask a cardiologist whether EECP is appropriate alongside your current medicines and treatment plan.
           </p>
 
           <div style={{ display: "flex", justifyContent: "center", gap: 14, flexWrap: "wrap", marginBottom: 52 }}>
@@ -762,7 +762,7 @@ function FinalCTA() {
             <a href="tel:08049058888" style={{ display: "inline-flex", alignItems: "center", height: 54, padding: "0 28px", borderRadius: 999, background: "rgba(255,255,255,0.12)", border: "1px solid rgba(255,255,255,0.22)", color: C.white, fontSize: 14, fontWeight: 900, textDecoration: "none", backdropFilter: "blur(12px)", transition: "background 0.2s" }}
               onMouseEnter={e => e.currentTarget.style.background = "rgba(255,255,255,0.18)"}
               onMouseLeave={e => e.currentTarget.style.background = "rgba(255,255,255,0.12)"}>
-              Call (080) 4905 8888
+              Call 080 4905 8888
             </a>
           </div>
 
@@ -773,9 +773,8 @@ function FinalCTA() {
             </h3>
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }} className="eecp-contact-grid">
               {[
-                ["Phone",    "(080) 4905 8888",          "tel:08049058888"],
-                ["Mobile",   "+91 97315 20700",          "tel:+919731520700"],
-                ["Email",    "md.excelcare@gmail.com",   "mailto:md.excelcare@gmail.com"],
+                ["Phone",    "080 4905 8888",          "tel:08049058888"],
+                ["Email",    "reception@excelcare.in",   "mailto:reception@excelcare.in"],
                 ["Location", "Excelcare Hospital, Bangalore", null],
               ].map(([label, val, href]) => (
                 <div key={label} style={{ padding: "12px 14px", borderRadius: 12, background: "rgba(255,255,255,0.08)", border: "1px solid rgba(255,255,255,0.12)" }}>
@@ -800,7 +799,6 @@ function CompactSectionToggle({
   id,
   title,
   subtitle,
-  image,
   open,
   onToggle,
   children,
@@ -832,12 +830,6 @@ function CompactSectionToggle({
         aria-expanded={open}
         aria-controls={`${id}-content`}
       >
-        {image ? (
-          <span className="eecp-compact-toggle-thumb" aria-hidden="true">
-            <img src={image} alt="" />
-          </span>
-        ) : null}
-
         <span className="eecp-compact-toggle-copy">
           <strong>{title}</strong>
           {subtitle ? <small>{subtitle}</small> : null}
@@ -905,7 +897,7 @@ export default function EECPPage() {
                 "No Hospital Stay",
                 "35 One-Hour Sessions",
                 "Walk In · Walk Out",
-                "Natural Bypass Therapy",
+                "Discussed with a Cardiologist",
               ].map((item) => (
                 <strong key={item}>{item}</strong>
               ))}
@@ -918,9 +910,8 @@ export default function EECPPage() {
           <div className="eecp-compact-sections-inner">
             <CompactSectionToggle
               id="what-is-eecp"
-              image={whatImg}
               title="What Is EECP?"
-              subtitle="Understand natural bypass therapy and how it supports heart health"
+              subtitle="Understand EECP and how it may support heart health"
               open={openSection === "what"}
               onToggle={() => toggleSection("what")}
             >
@@ -929,7 +920,6 @@ export default function EECPPage() {
 
             <CompactSectionToggle
               id="how-eecp-works"
-              image={mech1Img}
               title="How EECP Works"
               subtitle="Three mechanisms that improve blood flow and reduce cardiac workload"
               open={openSection === "how"}
@@ -940,7 +930,6 @@ export default function EECPPage() {
 
             <CompactSectionToggle
               id="eecp-comparison"
-              image={heroCardImg}
               title="EECP vs Bypass Surgery"
               subtitle="View a side-by-side comparison of treatment and recovery"
               open={openSection === "comparison"}
@@ -951,7 +940,6 @@ export default function EECPPage() {
 
             <CompactSectionToggle
               id="patient-outcomes"
-              image={mech2Img}
               title="Patient Outcomes"
               subtitle="Common improvements patients may experience after EECP"
               open={openSection === "outcomes"}
@@ -962,7 +950,6 @@ export default function EECPPage() {
 
             <CompactSectionToggle
               id="treatment-journey"
-              image={journeyImg}
               title="Treatment Journey"
               subtitle="What to expect during the complete 35-session programme"
               open={openSection === "journey"}
@@ -973,7 +960,6 @@ export default function EECPPage() {
 
             <CompactSectionToggle
               id="eecp-safety"
-              image={safetyImg}
               title="Safety & Suitability"
               subtitle="Safety information and conditions that require medical review"
               open={openSection === "safety"}
@@ -984,7 +970,6 @@ export default function EECPPage() {
 
             <CompactSectionToggle
               id="patient-stories"
-              image={heroCardImg}
               title="Patient Stories"
               subtitle="Read experiences shared by patients and families"
               open={openSection === "stories"}
@@ -995,7 +980,6 @@ export default function EECPPage() {
 
             <CompactSectionToggle
               id="why-excelcare"
-              image={drSureshImg}
               title="Why Choose Excelcare?"
               subtitle="Specialist leadership, advanced technology and personalised support"
               open={openSection === "why"}
@@ -1006,7 +990,6 @@ export default function EECPPage() {
 
             <CompactSectionToggle
               id="eecp-faq"
-              image={ctaImg}
               title="Frequently Asked Questions"
               subtitle="Open common questions about treatment, safety and results"
               open={openSection === "faq"}
@@ -1224,6 +1207,10 @@ export default function EECPPage() {
         /* =========================================================
            COMPACT SECTION BUTTONS
            ========================================================= */
+        .eecp-page .eecp-mobile-summary {
+          display: none;
+        }
+
         .eecp-compact-sections {
           padding: 34px 0 44px;
           background:
@@ -1580,7 +1567,7 @@ export default function EECPPage() {
           height: auto !important;
           padding: 10px 14px 10px 16px !important;
           display: grid !important;
-          grid-template-columns: 56px minmax(0,1fr) 36px !important;
+          grid-template-columns: minmax(0,1fr) 36px !important;
           align-items: center !important;
           gap: 13px !important;
           background: transparent !important;
@@ -1594,24 +1581,6 @@ export default function EECPPage() {
               rgba(215,181,109,.07)
             ) !important;
           border-bottom: 1px solid rgba(13,129,130,.12) !important;
-        }
-
-        .eecp-compact-toggle-thumb {
-          width: 56px !important;
-          height: 56px !important;
-          border-radius: 14px !important;
-          overflow: hidden !important;
-          border: 1px solid rgba(215,181,109,.48) !important;
-          background: #EAF5F4 !important;
-          box-shadow: 0 7px 16px rgba(3,56,61,.10) !important;
-        }
-
-        .eecp-compact-toggle-thumb img {
-          width: 100% !important;
-          height: 100% !important;
-          display: block !important;
-          object-fit: cover !important;
-          object-position: center !important;
         }
 
         .eecp-page .eecp-compact-toggle-copy {
@@ -1677,11 +1646,7 @@ export default function EECPPage() {
 
         @media (min-width: 901px) {
           .eecp-page .eecp-compact-sections-inner {
-            grid-template-columns: repeat(2, minmax(0,1fr)) !important;
-          }
-
-          .eecp-page .eecp-compact-toggle.open {
-            grid-column: 1 / -1 !important;
+            grid-template-columns: minmax(0, 1fr) !important;
           }
         }
 
@@ -2299,11 +2264,6 @@ export default function EECPPage() {
             box-shadow: 0 12px 30px rgba(3,56,61,.10) !important;
           }
 
-          /* No thumbnails on phones — keep the row compact */
-          .eecp-page .eecp-compact-toggle-thumb {
-            display: none !important;
-          }
-
           .eecp-page .eecp-compact-toggle-button {
             width: 100% !important;
             min-height: 68px !important;
@@ -2655,10 +2615,6 @@ export default function EECPPage() {
             align-items: center !important;
             justify-content: space-between !important;
             gap: 12px !important;
-          }
-
-          .eecp-page .eecp-compact-toggle-thumb {
-            display: none !important;
           }
 
           .eecp-page .eecp-compact-toggle-copy {

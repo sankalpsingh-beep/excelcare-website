@@ -81,7 +81,7 @@ const treatments = [
   ["Gastrointestinal Surgery", "Surgical treatment of stomach and intestinal disorders."],
   ["Wound & Soft-Tissue Surgery", "Care for wounds, abscesses and soft-tissue conditions."],
   ["Emergency & Trauma Surgery", "Urgent treatment for acute abdominal conditions and injuries."],
-  ["Day-Care Procedures", "Minimally invasive procedures planned for faster recovery."],
+  ["Day-Care Procedures", "Selected minimally invasive procedures may allow shorter observation; discharge depends on clinical assessment."],
   ["Lymph Node Biopsy", "Removal or sampling of a lymph node for laboratory evaluation."],
   ["ZSR Circumcision", "Stapler-assisted circumcision after clinical assessment."],
   ["Anti-Reflux Surgery", "Laparoscopic fundoplication for selected patients with persistent reflux."],
@@ -353,7 +353,7 @@ function Hero() {
             General Surgery · Excelcare Hospital
           </span>
           <h1>
-            Safe, Advanced Surgical Care for <em>Faster Recovery.</em>
+            Safe, Advanced Surgical Care <em>Tailored to Your Condition.</em>
           </h1>
           <p>
             Our general surgery team offers minimally invasive and traditional
@@ -365,8 +365,8 @@ function Hero() {
             <a className="gs-button gs-button-gold" href="/book-appointment">
               Request an Appointment
             </a>
-            <a className="gs-button gs-button-outline" href="tel:08049058810">
-              Call 080 4905 8810
+            <a className="gs-button gs-button-outline" href="tel:08049058888">
+              Call 080 4905 8888
             </a>
           </div>
 
@@ -590,7 +590,7 @@ function DetailsSection() {
               <>
                 <div className="gs-panel-intro">
                   <span>Treatments &amp; Services</span>
-                  <h3>Safe procedures planned around faster recovery</h3>
+                  <h3>Safe procedures planned around individual recovery needs</h3>
                 </div>
                 <DetailList items={treatments} itemLabel="treatments" />
               </>
@@ -696,7 +696,7 @@ function FinalCta() {
           <a className="gs-button gs-button-gold" href="/book-appointment">
             Book an Appointment
           </a>
-          <a className="gs-button gs-button-outline" href="tel:08049058810">
+          <a className="gs-button gs-button-outline" href="tel:08049058888">
             Call Hospital
           </a>
         </div>

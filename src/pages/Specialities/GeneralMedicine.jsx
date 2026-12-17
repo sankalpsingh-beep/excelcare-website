@@ -129,7 +129,7 @@ function GeneralMedicineHero() {
           <p>At ExcelCare, our General Medicine specialists provide expert diagnosis, treatment and preventive care for a wide range of acute and chronic health conditions, ensuring personalised care for patients of all ages.</p>
           <div className="gm-actions">
             <a className="gm-btn gm-btn-gold" href="/book-appointment">Request an Appointment</a>
-            <a className="gm-btn gm-btn-glass" href="tel:08049058810">Call 080 4905 8810</a>
+            <a className="gm-btn gm-btn-glass" href="tel:08049058888">Call 080 4905 8888</a>
           </div>
         </Reveal>
         <Reveal delay={120} className="gm-hero-card">
@@ -419,7 +419,7 @@ export default function GeneralMedicine() {
         <section className="gm-final-cta">
           <div className="gm-wrap gm-final-inner">
             <div><Eyebrow light>Excelcare General Medicine</Eyebrow><h2>Start with the right medical assessment.</h2><p>Book a consultation for persistent symptoms, chronic disease care or a preventive health review.</p></div>
-            <div className="gm-actions"><a className="gm-btn gm-btn-gold" href="/book-appointment">Book an Appointment</a><a className="gm-btn gm-btn-glass" href="tel:08049058810">Call Hospital</a></div>
+            <div className="gm-actions"><a className="gm-btn gm-btn-gold" href="/book-appointment">Book an Appointment</a><a className="gm-btn gm-btn-glass" href="tel:08049058888">Call Hospital</a></div>
           </div>
         </section>
       </main>

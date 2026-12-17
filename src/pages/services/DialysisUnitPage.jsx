@@ -24,6 +24,7 @@ const C = {
 };
 
 const hemodialysisCare = [
+  "Indicative hemodialysis session price: ₹2,100; confirm the current rate before booking",
   "Advanced US FDA-approved dialysis machines",
   "RO water treatment system designed to meet international dialysis water quality standards",
   "A choice of comfortable recliners or beds",
@@ -280,7 +281,7 @@ function MetaTags() {
           "@id": "https://excelcare.in/#hospital",
           name: "Excelcare Hospital",
           url: "https://excelcare.in/",
-          telephone: "+91-80-49058810",
+          telephone: "+91-80-49058888",
           address: {
             "@type": "PostalAddress",
             addressLocality: "Bengaluru",
@@ -306,7 +307,7 @@ function MetaTags() {
           medicalSpecialty: "Nephrology",
           description: pageDescription,
           image: dialysisHero,
-          telephone: "+91-80-49058810",
+          telephone: "+91-80-49058888",
           parentOrganization: {
             "@id": "https://excelcare.in/#hospital",
           },
@@ -550,8 +551,8 @@ export default function DialysisUnitPage() {
             <Link to="/book-appointment" className="dialysis-btn primary">
               Book a Dialysis Consultation <span>→</span>
             </Link>
-            <a href="tel:08049058810" className="dialysis-btn outline">
-              Call 080-49058810
+            <a href="tel:08049058888" className="dialysis-btn outline">
+              Call 080 4905 8888
             </a>
           </div>
         </div>
@@ -677,6 +678,9 @@ export default function DialysisUnitPage() {
             eyebrow="Frequently asked questions"
             title="The most common dialysis questions."
           />
+          <p style={{ maxWidth: 720, margin: "-18px auto 28px", textAlign: "center", color: "#4A6B67", fontSize: 14, lineHeight: 1.7 }}>
+            These answers are for general information. Dialysis scheduling and treatment decisions must be made by the treating nephrology team.
+          </p>
           <div className="compact-faq-list faq-grid">
             {faqs.slice(0, 6).map((faq, index) => (
               <details key={faq.q} className="faq-item">
@@ -700,7 +704,7 @@ export default function DialysisUnitPage() {
           </p>
           <div className="dialysis-actions center">
             <Link to="/book-appointment" className="dialysis-btn primary">Request an Appointment <span>→</span></Link>
-            <a href="tel:08049058810" className="dialysis-btn white-btn">Call Hospital</a>
+            <a href="tel:08049058888" className="dialysis-btn white-btn">Call Hospital</a>
           </div>
         </div>
       </section>

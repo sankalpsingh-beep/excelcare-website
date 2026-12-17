@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import {
   CalendarDays,
   CheckCircle2,
@@ -64,7 +65,6 @@ const SPECIALITIES = [
   "Pulmonology",
   "Urology",
   "Oncology",
-  "Ophthalmology",
   "Oral and Maxillofacial Surgery",
   "Dental & Maxillofacial",
   "Vascular Surgery",
@@ -180,10 +180,6 @@ const DOCTORS_BY_SPECIALITY = {
     "Dr Shivananda Swamy",
   ],
 
-  Ophthalmology: [
-    NO_PREFERENCE,
-  ],
-
   "Oral and Maxillofacial Surgery": [
     NO_PREFERENCE,
     "Dr Abhijit Joshi",
@@ -259,6 +255,7 @@ const SOURCE_OPTIONS = [
   "YouTube",
   "LinkedIn",
   "Google Search",
+  "Google Ads",
   "Website Direct",
   "Walk-in",
   "Other",
@@ -417,7 +414,7 @@ function useAppointmentSEO() {
           "ExcelCare Hospital",
 
         telephone:
-          "+91-80-4905-8810",
+          "+91-80-4905-8888",
 
         address: {
           "@type": "PostalAddress",
@@ -831,7 +828,7 @@ export default function BookAppointment() {
 
         setSubmitError(
           error?.message ||
-            "Unable to submit appointment request. Please call 080 4905 8810."
+            "Unable to submit appointment request. Please call 080 4905 8888."
         );
       } finally {
         setIsSubmitting(false);
@@ -1482,8 +1479,15 @@ export default function BookAppointment() {
                     I agree that
                     Excelcare Hospital may
                     contact the patient for
-                    appointment
-                    confirmation.
+                    appointment confirmation and
+                    that I have read the{" "}
+                    <Link to="/privacy-policy">
+                      Privacy Policy
+                    </Link>{" "}
+                    and{" "}
+                    <Link to="/terms-and-conditions">
+                      Terms &amp; Conditions
+                    </Link>.
 
                     <span className="booking-required-badge booking-required-inline">
                       Required

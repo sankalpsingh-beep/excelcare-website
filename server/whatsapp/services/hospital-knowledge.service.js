@@ -98,8 +98,8 @@ export function getHospitalKnowledge() {
     verifiedRecord({
       id: "cardiology-contact",
       category: "contact",
-      name: "Cardiology appointment and urgent cardiac contact shown on official website",
-      description: "+918049058810",
+      name: "Hospital appointment contact shown on official website",
+      description: "+918049058888",
       url: "https://excelcare.in/specialities/cardiology",
     }),
     verifiedRecord({

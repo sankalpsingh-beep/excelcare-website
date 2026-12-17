@@ -22,7 +22,7 @@ const actions = [
     icon: Ambulance,
     title: "Emergency & Ambulance",
     description: "Immediate assistance whenever you need",
-    tel: "tel:08049058810",
+    tel: "tel:08049058888",
     emergency: true,
   },
   {

@@ -4,7 +4,7 @@ const metrics = [
   { value: 15, suffix: "+", label: "Specialties" },
   { value: 24, suffix: "/7", label: "ICU & ER" },
   { value: "NABH", suffix: "", label: "Accredited", isText: true },
-  { value: 10000, suffix: "+", label: "Patients Served", compact: true },
+  { value: 360000, suffix: "+", label: "Patients Served", compact: true },
 ];
 
 function CountUp({ target, suffix, duration = 1200, isText, compact }) {

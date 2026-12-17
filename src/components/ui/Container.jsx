@@ -2134,12 +2134,12 @@ export default function Navbar() {
               </span>
 
               <a
-                href="tel:08049058810"
+                href="tel:08049058888"
                 className="navbar-emergency-number"
                 aria-label="Call ambulance"
               >
                 <span className="navbar-emergency-number-desktop">
-                  080-49058810
+                  080 4905 8888
                 </span>
 
                 <span className="navbar-emergency-number-mobile">

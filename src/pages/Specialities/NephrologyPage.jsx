@@ -119,7 +119,7 @@ const faqs = [
   },
   {
     q: "Can diabetes and high blood pressure affect the kidneys?",
-    a: "Yes. Diabetes and hypertension are the two leading causes of kidney disease. ExcelCare's early-screening approach helps catch changes sooner, which can slow or even halt the progression of kidney damage.",
+    a: "Yes. Diabetes and hypertension are leading causes of kidney disease. Medical assessment and early risk management may help manage kidney-related complications; the outcome depends on the individual and is not guaranteed.",
     variant: "pressure",
   },
   {
@@ -208,7 +208,7 @@ function useNephrologySEO() {
           "@id": `${canonicalUrl}#hospital`,
           name: "ExcelCare Hospital",
           url: "https://www.excelcare.in/",
-          telephone: "+91-80-4905-8810",
+          telephone: "+91-80-4905-8888",
           medicalSpecialty: ["Nephrology", "Kidney Care"],
           areaServed: {
             "@type": "City",
@@ -575,8 +575,8 @@ export default function NephrologyPage() {
                 Request an Appointment
               </Link>
 
-              <a href="tel:08049058810" className="ghost-btn">
-                Call 080 4905 8810
+              <a href="tel:08049058888" className="ghost-btn">
+                Call 080 4905 8888
               </a>
             </div>
           </Reveal>

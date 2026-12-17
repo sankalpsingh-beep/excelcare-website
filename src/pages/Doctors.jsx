@@ -290,7 +290,7 @@ const NEW_DOCTORS = [
     name: "Arun Gunavardhanan",
     department: "Nephrology",
     qualification: "MBBS, MD General Medicine, DrNB Nephrology",
-    experience: 1,
+    experience: null,
     slug: "arun-gunavardhanan",
     image: drArunGunavardhananImage,
     featured: false,

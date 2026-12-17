@@ -68,7 +68,7 @@ const symptoms = [
 const services = [
   { title: "Orthopaedic consultation and clinical assessment", body: "Evaluation of bone, joint, muscle and spine-related problems." },
   { title: "Joint replacement surgery", body: "Hip, knee and shoulder replacement for severe joint damage or arthritis." },
-  { title: "Arthroscopic surgery", body: "Keyhole procedures for joint injuries with smaller cuts and faster recovery." },
+  { title: "Arthroscopic surgery", body: "Keyhole procedures for selected joint injuries; recovery varies by diagnosis and individual health." },
   { title: "Fracture fixation and trauma surgery", body: "Treatment for fractures, dislocations and accident-related injuries." },
   { title: "Spine surgery and minimally invasive spinal procedures", body: "Surgical care for selected spine conditions causing pain or nerve symptoms." },
   { title: "Sports injury management and rehabilitation", body: "Care for ligament, tendon and muscle injuries with recovery support." },
@@ -97,7 +97,7 @@ const kneeProcedures = [
   {
     title: "Partial Replacement",
     subtitle: "Preserving healthy bone and tissue",
-    body: "Only the damaged section of the knee is replaced. Smaller incision, less blood loss and often a faster, more natural recovery with preserved bone stock.",
+    body: "Only the damaged section of the knee is replaced. The surgical approach and recovery experience vary by patient and are discussed before surgery.",
     stat: "Faster",
     statLabel: "Recovery vs total",
     img: kneePartialImage,
@@ -236,8 +236,8 @@ function Hero() {
                 Request an Appointment <ArrowIcon />
               </a>
 
-              <a href="tel:08049058810" className="o-btn o-btn-outline">
-                Call 080 4905 8810
+              <a href="tel:08049058888" className="o-btn o-btn-outline">
+                Call 080 4905 8888
               </a>
             </div>
 

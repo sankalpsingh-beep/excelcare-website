@@ -89,7 +89,7 @@ export default function BookAppointment() {
               </p>
               <div className="booking-trust-row">
                 <span><CheckCircle2 size={16} /> NABH Accredited</span>
-                <span><Phone size={16} /> 080 4905 8810</span>
+                <span><Phone size={16} /> 080 4905 8888</span>
                 <span><Clock size={16} /> 24/7 Emergency</span>
               </div>
             </div>
@@ -172,7 +172,7 @@ export default function BookAppointment() {
                 Submit Appointment Request <CalendarDays size={18} />
               </button>
 
-              <p className="booking-note">For emergency, call <a href="tel:08049058810">080 4905 8810</a> directly.</p>
+              <p className="booking-note">For emergencies, visit the nearest emergency department or call local emergency services.</p>
             </form>
           </div>
         </section>

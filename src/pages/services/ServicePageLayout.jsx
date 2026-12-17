@@ -81,7 +81,7 @@ function useServiceSEO(page) {
           "@type": "Hospital",
           name: "Excelcare Hospital",
           url: "https://www.excelcare.in",
-          telephone: "+91-80-4905-8810",
+          telephone: "+91-80-4905-8888",
           address: {
             "@type": "PostalAddress",
             addressLocality: "Bangalore",
@@ -180,8 +180,8 @@ function ServiceHero({ page }) {
               <Link to="/book-appointment" className="ec-btn ec-btn-gold">
                 Request an Appointment <span>→</span>
               </Link>
-              <a href="tel:08049058810" className="ec-btn ec-btn-ghost">
-                Call 080 4905 8810
+              <a href="tel:08049058888" className="ec-btn ec-btn-ghost">
+                Call 080 4905 8888
               </a>
             </div>
           </div>
@@ -319,7 +319,7 @@ function FinalCTA({ page }) {
             <Link to="/book-appointment" className="ec-btn ec-btn-gold">
               Request an Appointment <span>→</span>
             </Link>
-            <a href="tel:08049058810" className="ec-btn ec-btn-ghost">
+            <a href="tel:08049058888" className="ec-btn ec-btn-ghost">
               Call Hospital
             </a>
           </div>

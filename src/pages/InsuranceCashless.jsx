@@ -310,7 +310,7 @@ export default function InsuranceCashless() {
               <p>
                 Search the list below to see whether your insurance or TPA is
                 currently listed with Excelcare Hospital. If your insurance is
-                not listed, call 080 49058886 or email
+                not listed, call 080 4905 8888 or email
                 ins.excelcare@gmail.com.
               </p>
             </div>
@@ -488,7 +488,7 @@ export default function InsuranceCashless() {
             </p>
 
             <div>
-              <a href="tel:08049058886"><Phone size={15} />080 49058886</a>
+              <a href="tel:08049058888"><Phone size={15} />080 4905 8888</a>
               <a href="mailto:ins.excelcare@gmail.com"><Mail size={15} />Email Insurance Desk</a>
             </div>
           </div>
@@ -528,11 +528,11 @@ export default function InsuranceCashless() {
               For cashless insurance and TPA assistance, contact:
             </p>
 
-            <a href="tel:08049058886" className="ic-phone-number">
-              080 49058886
+            <a href="tel:08049058888" className="ic-phone-number">
+              080 4905 8888
             </a>
 
-            <a href="tel:08049058886" className="ic-btn-primary ic-phone-call-now">
+            <a href="tel:08049058888" className="ic-btn-primary ic-phone-call-now">
               <Phone size={18} />
               Call Now
             </a>

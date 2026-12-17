@@ -756,6 +756,7 @@ export default function PatientTestimonials() {
               Real experiences shared by patients and families who trusted
               Excelcare for consultations, surgery, emergency support and
               recovery.
+              Individual experiences vary from person to person.
             </p>
           </div>
 

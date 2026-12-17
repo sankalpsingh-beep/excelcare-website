@@ -572,9 +572,9 @@ background: "linear-gradient(135deg, #0a6668 0%, #0a6668 48%, #0d8182 100%)",   
                     <ArrowRight size={16} />
                   </a>
 
-                  <a href="tel:08049058810" style={{ ...styles.btn, ...styles.secondaryBtn }}>
+                  <a href="tel:08049058888" style={{ ...styles.btn, ...styles.secondaryBtn }}>
                     <Phone size={16} />
-                    080-49058810
+                    080 4905 8888
                   </a>
                 </div>
               </div>
@@ -830,7 +830,7 @@ background: "linear-gradient(135deg, #0a6668 0%, #0a6668 48%, #0d8182 100%)",   
 
             <div style={styles.supportActions}>
               <a
-                href="tel:08049058810"
+                href="tel:08049058888"
                 style={{ ...styles.btn, background: "#ffffff", color: brandTeal }}
               >
                 <Phone size={16} />

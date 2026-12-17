@@ -3,7 +3,6 @@ import {
   CalendarDays,
   Phone,
   Search,
-  Siren,
 } from "lucide-react";
 
 const actions = [
@@ -11,16 +10,8 @@ const actions = [
     id: "call",
     label: "Call",
     icon: Phone,
-    href: "tel:08049058810",
+    href: "tel:08049058888",
     type: "anchor",
-  },
-  {
-    id: "emergency",
-    label: "Emergency",
-    icon: Siren,
-    href: "tel:08049058810",
-    type: "anchor",
-    highlighted: true,
   },
   {
     id: "doctor",
@@ -199,10 +190,9 @@ export default function MobileBottomNav() {
           .mobile-bottom-nav {
             display: grid;
             grid-template-columns:
-              minmax(62px, 0.82fr)
-              minmax(76px, 1fr)
-              minmax(76px, 1fr)
-              minmax(100px, 1.32fr);
+              minmax(72px, 1fr)
+              minmax(74px, 1fr)
+              minmax(112px, 1.42fr);
           }
 
           body {
@@ -217,10 +207,9 @@ export default function MobileBottomNav() {
         @media (max-width: 390px) {
           .mobile-bottom-nav {
             grid-template-columns:
-              minmax(55px, 0.78fr)
-              minmax(69px, 0.95fr)
+              minmax(68px, 0.94fr)
               minmax(70px, 0.98fr)
-              minmax(96px, 1.3fr);
+              minmax(104px, 1.36fr);
           }
 
           .mobile-bottom-nav-label {
@@ -242,10 +231,9 @@ export default function MobileBottomNav() {
         @media (max-width: 340px) {
           .mobile-bottom-nav {
             grid-template-columns:
-              minmax(50px, 0.74fr)
-              minmax(64px, 0.92fr)
+              minmax(64px, 0.9fr)
               minmax(66px, 0.94fr)
-              minmax(90px, 1.25fr);
+              minmax(96px, 1.32fr);
           }
 
           .mobile-bottom-nav-item {

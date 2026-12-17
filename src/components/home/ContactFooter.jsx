@@ -109,14 +109,14 @@ export default function ContactFooter() {
           <div className="cf-footer-top">
             <div className="cf-brand">
               <span>Excelcare Hospital</span>
-              <h3>Care, comfort and cure.</h3>
+              <h3>Coordinated care at Excelcare.</h3>
               <p>
                 Multispeciality healthcare built around clinical expertise,
                 thoughtful communication and dependable patient support.
               </p>
 
               <div className="cf-contact-links">
-                <a href="tel:08049058810">Emergency: 080 4905 8810</a>
+                <a href="tel:08049058888">Appointments: 080 4905 8888</a>
                 <a href="mailto:reception@excelcare.in">
                   reception@excelcare.in
                 </a>
@@ -207,6 +207,15 @@ export default function ContactFooter() {
               © {new Date().getFullYear()} Excelcare Hospital. All rights
               reserved.
             </p>
+          </div>
+          <div className="cf-legal">
+            <div className="cf-legal-container">
+              <p>Website information is for general guidance and does not replace professional medical advice.</p>
+              <div className="cf-legal-links">
+                <Link to="/privacy-policy">Privacy Policy</Link>
+                <Link to="/terms-and-conditions">Terms &amp; Conditions</Link>
+              </div>
+            </div>
           </div>
         </div>
       </footer>

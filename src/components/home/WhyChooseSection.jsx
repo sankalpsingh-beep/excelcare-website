@@ -17,8 +17,8 @@ const reasons = [
     title: "Emergency Care, 24/7",
     description:
       "Round-the-clock emergency, ambulance and intensive care support whenever urgent medical attention is needed.",
-    proof: "Call 080 4905 8810",
-    tel: "tel:08049058810",
+    proof: "Call 080 4905 8888",
+    tel: "tel:08049058888",
   },
   {
     id: "icu",

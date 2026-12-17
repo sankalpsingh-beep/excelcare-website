@@ -220,11 +220,11 @@ export default function DrRoopaSureshProfile() {
                 </Link>
 
                 <a
-                  href="tel:08049058810"
+                  href="tel:08049058888"
                   className="doctor-profile-call-btn"
                 >
                   <Phone size={17} />
-                  080-49058810
+                  080 4905 8888
                 </a>
               </div>
             </div>
@@ -420,7 +420,7 @@ export default function DrRoopaSureshProfile() {
               </Link>
 
               <a
-                href="tel:08049058810"
+                href="tel:08049058888"
                 className="doctor-profile-call-btn"
               >
                 <Phone size={17} />

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import {
   MapPin,
   Phone,
@@ -89,14 +90,14 @@ export default function Contact() {
         success: false,
         error:
           result.message ||
-          "Something went wrong while submitting the form. Please try again or call 080-49058810.",
+          "Something went wrong while submitting the form. Please try again or call 080 4905 8888.",
       });
     } catch (error) {
       setFormStatus({
         loading: false,
         success: false,
         error:
-          "Unable to submit the form right now. Please check your internet connection or call 080-49058810.",
+          "Unable to submit the form right now. Please check your internet connection or call 080 4905 8888.",
       });
     }
   }
@@ -147,7 +148,7 @@ export default function Contact() {
                     <h3>Phone</h3>
 
                     <p>
-                      <a href="tel:08049058810">080-49058810</a>
+                      <a href="tel:08049058888">080 4905 8888</a>
                     </p>
                   </div>
                 </div>
@@ -176,7 +177,7 @@ export default function Contact() {
                         ins.excelcare@gmail.com
                       </a>
                       <br />
-                      <a href="tel:08049058886">080-49058886</a>
+                      <a href="tel:08049058888">080 4905 8888</a>
                     </p>
                   </div>
                 </div>
@@ -318,6 +319,14 @@ export default function Contact() {
                     placeholder="Share your concern or enquiry, if any"
                   />
                 </div>
+
+                <label style={{ display: "flex", alignItems: "flex-start", gap: 10, fontSize: 13, lineHeight: 1.5 }}>
+                  <input type="checkbox" name="consent" required />
+                  <span>
+                    I agree to be contacted about this enquiry and have read the{" "}
+                    <Link to="/privacy-policy">Privacy Policy</Link>.
+                  </span>
+                </label>
 
                 <button
                   type="submit"

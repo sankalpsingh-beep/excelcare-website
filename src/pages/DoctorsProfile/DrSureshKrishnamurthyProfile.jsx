@@ -72,7 +72,7 @@ const achievements = [
 ];
 
 const medicalPhilosophy =
-  "World-class cardiac care should be accessible, ethical and centred around every patient’s individual needs.";
+  "Cardiac care should be accessible, ethical and centred around every patient’s individual needs.";
 
 function ProfileDisclosure({
   icon: Icon,
@@ -224,11 +224,11 @@ export default function DrSureshKrishnamurthyProfile() {
                 </Link>
 
                 <a
-                  href="tel:08049058810"
+                  href="tel:08049058888"
                   className="doctor-profile-call-btn"
                 >
                   <Phone size={17} />
-                  080-49058810
+                  080 4905 8888
                 </a>
               </div>
             </div>
@@ -436,7 +436,7 @@ export default function DrSureshKrishnamurthyProfile() {
               </Link>
 
               <a
-                href="tel:08049058810"
+                href="tel:08049058888"
                 className="doctor-profile-call-btn"
               >
                 <Phone size={17} />

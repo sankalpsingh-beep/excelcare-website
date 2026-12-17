@@ -65,7 +65,7 @@ export default function DrTusharaJaiprakashProfile() {
               </div>
               <div className="doctor-profile-actions">
                 <Link to="/book-appointment?doctor=Dr%20Tushara%20Jaiprakash" className="doctor-profile-primary-btn">Request Appointment<ArrowRight size={18} /></Link>
-                <a href="tel:08049058810" className="doctor-profile-call-btn"><Phone size={17} />080-49058810</a>
+                <a href="tel:08049058888" className="doctor-profile-call-btn"><Phone size={17} />080 4905 8888</a>
               </div>
             </div>
           </div>
@@ -95,7 +95,7 @@ export default function DrTusharaJaiprakashProfile() {
               <div className="contact-details-grid"><div className="contact-detail-card"><CalendarDays size={18} /><span><small>OPD Time</small><strong>7:00&ndash;8:30 PM</strong></span></div><div className="contact-detail-card"><Clock3 size={18} /><span><small>Schedule</small><strong>By appointment</strong></span></div><div className="contact-detail-card"><Video size={18} /><span><small>Modes</small><strong>In-hospital &amp; video consultation</strong></span></div><div className="contact-detail-card"><Languages size={18} /><span><small>Languages</small><strong>{languages.join(", ")}</strong></span></div><div className="contact-detail-card"><MapPin size={18} /><span><small>Practice</small><strong>SCENT Jayanagar</strong></span></div></div>
             </ProfileDisclosure>
           </div>
-          <div className="doctor-profile-compact-cta"><div><span>Dermatology Consultation</span><h2>Ready to consult Dr Tushara Jaiprakash?</h2><p>Request an appointment for skin, hair, laser and aesthetic care at Excelcare Hospital.</p></div><div className="doctor-profile-final-actions"><Link to="/book-appointment?doctor=Dr%20Tushara%20Jaiprakash" className="doctor-profile-primary-btn">Request Appointment<ArrowRight size={18} /></Link><a href="tel:08049058810" className="doctor-profile-call-btn"><Phone size={17} />Call Hospital</a></div></div>
+          <div className="doctor-profile-compact-cta"><div><span>Dermatology Consultation</span><h2>Ready to consult Dr Tushara Jaiprakash?</h2><p>Request an appointment for skin, hair, laser and aesthetic care at Excelcare Hospital.</p></div><div className="doctor-profile-final-actions"><Link to="/book-appointment?doctor=Dr%20Tushara%20Jaiprakash" className="doctor-profile-primary-btn">Request Appointment<ArrowRight size={18} /></Link><a href="tel:08049058888" className="doctor-profile-call-btn"><Phone size={17} />Call Hospital</a></div></div>
           <div className="tushara-social-profile"><a href="https://www.instagram.com/dr.tusharajprakash?igsh=dDRnY2RicW9kOTkw&amp;utm_source=qr" target="_blank" rel="noreferrer">Instagram profile<ArrowRight size={16} /></a></div>
         </div>
       </section>

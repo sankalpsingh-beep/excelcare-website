@@ -157,7 +157,7 @@ function Hero() {
 
             <div className="hero-actions">
               <Link to="/book-appointment">Request an Appointment</Link>
-              <a href="tel:08049058810" className="secondary">Emergency: 080 4905 8810</a>
+              <a href="tel:08049058888" className="secondary">Call Hospital: 080 4905 8888</a>
             </div>
 
             <div className="stats-grid">
@@ -300,7 +300,7 @@ function FAQ() {
         <div className="faq-left">
           <SectionTag>FAQs</SectionTag>
           <h2>Common questions about pulmonology care</h2>
-          <p>These answers can be reviewed and approved by the Pulmonology team before final publishing.</p>
+          <p>Answers are provided for general information and do not replace an individual clinical assessment.</p>
           <img src={symptomsImage} alt="Pulmonology consultation and patient care" />
         </div>
 
@@ -451,7 +451,7 @@ function Emergency() {
             <h2>Sudden severe breathlessness may need immediate emergency care.</h2>
             <p>Sudden severe breathlessness, chest pain, bluish lips, confusion or very low oxygen levels may need immediate emergency care. Visit the Emergency Department directly or call for ambulance support.</p>
           </div>
-          <a href="tel:08049058810">080 4905 8810</a>
+          <a href="tel:08049058888">080 4905 8888</a>
         </div>
       </div>
     </section>

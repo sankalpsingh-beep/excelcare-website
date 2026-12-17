@@ -539,11 +539,11 @@ export default function AdmissionDischarge() {
                   </a>
 
                   <a
-                    href="tel:08049058810"
+                    href="tel:08049058888"
                     style={{ ...styles.btn, ...styles.secondaryBtn }}
                   >
                     <Phone size={16} />
-                    080-49058810
+                    080 4905 8888
                   </a>
                 </div>
               </div>
@@ -790,7 +790,7 @@ export default function AdmissionDischarge() {
 
             <div style={styles.supportActions}>
               <a
-                href="tel:08049058810"
+                href="tel:08049058888"
                 style={{ ...styles.btn, background: "#ffffff", color: brandTeal }}
               >
                 <Phone size={16} />

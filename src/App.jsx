@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from "react-router-dom";
 
 import { supabase } from "./lib/supabaseClient";
 import AnnouncementsPage from "./pages/AnnouncementsPage";
@@ -68,6 +68,74 @@ import PharmacyPage from "./pages/services/PharmacyPage";
 import RadiologyAndImagingPage from "./pages/services/RadiologyAndImagingPage";
 import DialysisUnitPage from "./pages/services/DialysisUnitPage";
 import WhatsAppChat from "./pages/WhatsAppChat";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import TermsConditions from "./pages/TermsConditions";
+
+const ROUTE_META = {
+  "/": ["Excelcare Hospital | Multispeciality Hospital in Bangalore", ""],
+  "/about": ["About Excelcare Hospital | Multispeciality Care in Bangalore", "/about"],
+  "/book-appointment": ["Book an Appointment | Excelcare Hospital", "/book-appointment"],
+  "/contact": ["Contact Excelcare Hospital | Bangalore", "/contact"],
+  "/specialities": ["Specialities | Excelcare Hospital Bangalore", "/specialities"],
+  "/specialities/natural-bypass-eecp": ["EECP Therapy | Excelcare Hospital Bangalore", "/specialities/natural-bypass-eecp"],
+  "/specialities/eecp": ["EECP Therapy | Excelcare Hospital Bangalore", "/specialities/natural-bypass-eecp"],
+  "/specialities/esmi": ["Sports Medicine | Excelcare Sports Medicine Institute", "/specialities/esmi"],
+  "/specialities/esmi-sports-medicine": ["Sports Medicine | Excelcare Sports Medicine Institute", "/specialities/esmi-sports-medicine"],
+  "/specialities/pulmonology": ["Pulmonology | Lung & Respiratory Care | Excelcare", "/specialities/pulmonology"],
+  "/specialities/nephrology": ["Nephrology & Kidney Care | Excelcare Hospital", "/specialities/nephrology"],
+  "/specialities/orthopaedics": ["Orthopaedics & Joint Care | Excelcare Hospital", "/specialities/orthopaedics"],
+  "/specialities/ortho": ["Orthopaedics & Joint Care | Excelcare Hospital", "/specialities/orthopaedics"],
+  "/specialities/cardiology": ["Cardiology & Heart Care | Excelcare Hospital", "/specialities/cardiology"],
+  "/specialities/general-surgery": ["General Surgery | Excelcare Hospital Bangalore", "/specialities/general-surgery"],
+  "/specialities/general-medicine": ["General Medicine | Excelcare Hospital Bangalore", "/specialities/general-medicine"],
+  "/health-packages": ["Health Packages | Excelcare Hospital Bangalore", "/health-packages"],
+  "/services/pharmacy": ["Pharmacy | Excelcare Hospital Bangalore", "/services/pharmacy"],
+  "/admission-discharge": ["Admission & Discharge Guide | Excelcare Hospital", "/admission-discharge"],
+  "/privacy-policy": ["Privacy Policy | Excelcare Hospital", "/privacy-policy"],
+  "/terms-and-conditions": ["Terms & Conditions | Excelcare Hospital", "/terms-and-conditions"],
+  "/doctors": ["Doctors | Consultant Specialists | Excelcare Hospital", "/doctors"],
+  "/careers": ["Careers | Excelcare Hospital Bangalore", "/careers"],
+  "/careers/apply": ["Career Application | Excelcare Hospital", "/careers/apply"],
+  "/library": ["Health Library | Excelcare Hospital", "/library"],
+  "/admission-discharge": ["Admission & Discharge Guide | Excelcare Hospital", "/admission-discharge"],
+  "/visitor-information": ["Visitor Information | Excelcare Hospital", "/visitor-information"],
+  "/insurance-tpa": ["Insurance & TPA | Excelcare Hospital", "/insurance-tpa"],
+  "/health-packages": ["Health Packages | Excelcare Hospital Bangalore", "/health-packages"],
+  "/services": ["Hospital Services | Excelcare Hospital Bangalore", "/services"],
+  "/services/emergency-and-trauma": ["Emergency & Trauma Services | Excelcare Hospital", "/services/emergency-and-trauma"],
+  "/services/icu-and-critical-care": ["ICU & Critical Care | Excelcare Hospital", "/services/icu-and-critical-care"],
+  "/services/operation-theatres": ["Operation Theatres | Excelcare Hospital", "/services/operation-theatres"],
+  "/services/homecare-services": ["Homecare Services | Excelcare Hospital Bangalore", "/services/homecare-services"],
+  "/services/laboratory-services": ["Laboratory Services | Excelcare Hospital Bangalore", "/services/laboratory-services"],
+  "/services/radiology-and-imaging": ["Radiology & Imaging | Excelcare Hospital Bangalore", "/services/radiology-and-imaging"],
+  "/services/dialysis-unit": ["Dialysis Unit | Excelcare Hospital Bangalore", "/services/dialysis-unit"],
+};
+
+function RouteMeta() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    const meta = ROUTE_META[pathname];
+    if (!meta) return;
+
+    document.title = meta[0];
+
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.setAttribute("rel", "canonical");
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute(
+      "href",
+      meta[1]
+        ? `https://www.excelcare.in${meta[1]}`
+        : "https://www.excelcare.in/"
+    );
+  }, [pathname]);
+
+  return null;
+}
 
 function ProtectedRoute({ children }) {
   const [loading, setLoading] = useState(true);
@@ -127,6 +195,7 @@ function ProtectedRoute({ children }) {
 function App() {
   return (
     <BrowserRouter>
+      <RouteMeta />
       <ScrollToTop />
 
       <Routes>
@@ -185,6 +254,8 @@ function App() {
           <Route path="/insurance-tpa" element={<InsuranceCashless />} />
           <Route path="/admission-discharge" element={<AdmissionDischarge />} />
           <Route path="/visitor-information" element={<VisitorInformation />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/terms-and-conditions" element={<TermsConditions />} />
           <Route path="/announcements" element={<AnnouncementsPage />} />
           <Route path="/resources/visitor-information" element={<VisitorInformation />} />
 
@@ -197,7 +268,7 @@ function App() {
           <Route path="/services/pharmacy" element={<PharmacyPage />} />
           <Route path="/services/radiology-and-imaging" element={<RadiologyAndImagingPage />} />
           <Route path="/services/dialysis-unit" element={<DialysisUnitPage />} />
-<Route path="/specialities/eecp" element={<EECPPage />} />
+          <Route path="/specialities/eecp" element={<Navigate to="/specialities/natural-bypass-eecp" replace />} />
           <Route path="/health-packages" element={<HealthPackages />} />
 
           <Route

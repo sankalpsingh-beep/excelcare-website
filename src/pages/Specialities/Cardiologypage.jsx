@@ -89,7 +89,7 @@ function useCardiologySEO() {
       name: "Excelcare Hospital — Cardiology Department",
       medicalSpecialty: "Cardiovascular",
       url: SEO_DATA.url,
-      telephone: "+91-80-4905-8810",
+      telephone: "+91-80-4905-8888",
       image: SEO_DATA.image,
       department: {
         "@type": "MedicalClinic",
@@ -243,7 +243,7 @@ An honours graduate of Madras Medical College, he pursued advanced training in I
 
 During his tenure in the United States, Dr. Suresh served as Director of Heart Failure Services and Associate Director of the Cardiovascular Fellowship Program at SUNY Stony Brook, New York.
 
-He founded Excelcare Hospital with a vision to bring world-class specialist care closer to families in South Bangalore through compassion, integrity, clinical excellence and transparent medical practice.`,
+He founded Excelcare Hospital with a vision to provide specialist care closer to families in South Bangalore through compassion, integrity, clinical excellence and transparent medical practice.`,
     expertise,
     image: drSureshKrishnamurthyImage,
     profileLink: "/doctors/dr-suresh-krishnamurthy",
@@ -1042,10 +1042,10 @@ function Hero() {
 Request an Appointment            </a>
 
             <a
-              href="tel:08049058810"
+              href="tel:08049058888"
               className="cardiology-gm-btn cardiology-gm-btn-glass"
             >
-              Call 080 4905 8810
+              Call 080 4905 8888
             </a>
           </div>
         </FadeIn>
@@ -1341,9 +1341,9 @@ function Emergency() {
             <p style={{ color: C.bodyDark, fontSize: 15, lineHeight: 1.8, marginBottom: 28 }}>
               Seek emergency care immediately. Do not wait for symptoms to pass.
             </p>
-            <a href="tel:08049058810" style={{ display: "inline-flex", alignItems: "center", gap: 10, minHeight: 54, padding: "0 28px", borderRadius: 999, background: C.teal, color: C.white, fontSize: 16, fontWeight: 900, textDecoration: "none", boxShadow: "0 16px 40px rgba(13,129,130,0.18)" }}>
-              Emergency: 080 4905 8810
-            </a>
+            <Link to="/services/emergency-and-trauma" style={{ display: "inline-flex", alignItems: "center", gap: 10, minHeight: 54, padding: "0 28px", borderRadius: 999, background: C.teal, color: C.white, fontSize: 16, fontWeight: 900, textDecoration: "none", boxShadow: "0 16px 40px rgba(13,129,130,0.18)" }}>
+              Emergency Services
+            </Link>
           </FadeIn>
 
           <FadeIn delay={60}>
@@ -1827,8 +1827,8 @@ function FAQ() {
               <div className="faq-emergency-note">
                 <span />
                 <p>
-                  Severe chest pain or breathlessness? Call{" "}
-                  <strong>080 4905 8810</strong> immediately.
+                  Severe chest pain or breathlessness? Seek emergency care
+                  immediately.
                 </p>
               </div>
             </div>
@@ -1922,7 +1922,7 @@ function FinalCTA() {
                <IcoArrow size={13} color={C.white} />
             </a>
             <a
-              href="tel:08049058810"
+              href="tel:08049058888"
               style={{
                 display: "inline-flex",
                 alignItems: "center",
@@ -1937,7 +1937,7 @@ function FinalCTA() {
                 textDecoration: "none",
               }}
             >
-              Call 080 4905 8810
+              Call 080 4905 8888
             </a>
           </div>
         </FadeIn>

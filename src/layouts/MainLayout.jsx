@@ -5,7 +5,6 @@ import {
   CalendarDays,
   Phone,
   Search,
-  Siren,
 } from "lucide-react";
 
 export default function MainLayout() {
@@ -29,21 +28,12 @@ export default function MainLayout() {
       <div className="mobile-action-bar">
         <div className="mobile-action-grid">
           <a
-            href="tel:+918431291021"
+            href="tel:08049058888"
             className="mobile-action-item mobile-action-call"
-            aria-label="Call Excelcare Hospital at 8431291021"
+            aria-label="Call Excelcare Hospital at 080 4905 8888"
           >
             <Phone size={17} aria-hidden="true" />
             <span className="mobile-action-label">Call</span>
-          </a>
-
-          <a
-            href="tel:08049058810"
-            className="mobile-action-item mobile-action-emergency"
-            aria-label="Call Excelcare emergency at 08049058810"
-          >
-            <Siren size={17} aria-hidden="true" />
-            <span className="mobile-action-label">Emergency</span>
           </a>
 
           <Link
@@ -98,7 +88,6 @@ export default function MainLayout() {
         .mobile-action-grid {
           display: grid;
           grid-template-columns:
-            minmax(56px, 0.78fr)
             minmax(72px, 1fr)
             minmax(74px, 1fr)
             minmax(112px, 1.42fr);
@@ -174,11 +163,6 @@ export default function MainLayout() {
           color: #0D8182;
         }
 
-        .mobile-action-emergency {
-          background: #0D8182;
-          color: #ffffff;
-        }
-
         .mobile-action-doctor {
           background: #ffffff;
           color: #0D8182;
@@ -207,7 +191,6 @@ export default function MainLayout() {
         @media (max-width: 390px) {
           .mobile-action-grid {
             grid-template-columns:
-              minmax(52px, 0.72fr)
               minmax(68px, 0.94fr)
               minmax(70px, 0.98fr)
               minmax(104px, 1.36fr);
@@ -232,7 +215,6 @@ export default function MainLayout() {
         @media (max-width: 350px) {
           .mobile-action-grid {
             grid-template-columns:
-              minmax(48px, 0.68fr)
               minmax(64px, 0.9fr)
               minmax(66px, 0.94fr)
               minmax(96px, 1.32fr);

@@ -160,6 +160,7 @@ export default function HeroSection() {
   const trustStripRef = useRef(null);
 
   const slide = slides[activeSlide];
+  const isEmergencySlide = slide.cta === "Emergency Services";
 
   const showSlide = (index, pauseAfterInteraction = true) => {
     const nextIndex = (index + slides.length) % slides.length;
@@ -316,16 +317,28 @@ export default function HeroSection() {
               </Link>
 
               <a
-                href="tel:08049058810"
+                href={
+                  isEmergencySlide
+                    ? "tel:08049058810"
+                    : "tel:08049058888"
+                }
                 className="call-link"
-                aria-label="Call Excelcare Hospital at 080 4905 8810"
+                aria-label={
+                  isEmergencySlide
+                    ? "Call Excelcare Hospital emergency line at 080 4905 8810"
+                    : "Call Excelcare Hospital at 080 4905 8888"
+                }
               >
                 <span className="call-link-icon" aria-hidden="true">
                   <Phone size={17} />
                 </span>
                 <span className="call-link-copy">
-                  <small>Call us</small>
-                  <strong>080 4905 8810</strong>
+                  <small>
+                    {isEmergencySlide ? "Emergency" : "Call us"}
+                  </small>
+                  <strong>
+                    {isEmergencySlide ? "080 4905 8810" : "080 4905 8888"}
+                  </strong>
                 </span>
               </a>
             </div>

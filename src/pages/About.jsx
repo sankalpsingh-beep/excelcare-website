@@ -336,7 +336,7 @@ const values = [
   {
     icon: <Users size={22} />,
     title: "Accessible Care",
-    desc: "World-class healthcare should not require a flight. We exist to make expert specialty care available in your neighbourhood.",
+    desc: "Specialist healthcare should be accessible close to home, with clear guidance and coordinated support.",
   },
   {
     icon: <CheckCircle size={22} />,
@@ -528,8 +528,8 @@ function EnhancedCTA() {
     <section className="au-cta-v2">
       <div className="au-cta-v2-bg">
         <img
-          src="https://images.unsplash.com/photo-1504813184591-01572f98c85f?w=1600&q=80"
-          alt=""
+          src={statImage4}
+          alt="Excelcare Hospital clinical and patient-care environment"
           className="au-cta-v2-bg-img"
           aria-hidden="true"
         />
@@ -569,9 +569,9 @@ function EnhancedCTA() {
               <ArrowRight size={15} />
             </Link>
 
-            <a href="tel:08049058810" className="au-cta-call-btn">
+            <a href="tel:08049058888" className="au-cta-call-btn">
               <Phone size={15} />
-              080-49058810
+              080 4905 8888
             </a>
           </div>
         </FadeIn>
@@ -651,11 +651,11 @@ export default function AboutUs() {
                   <ChevronRight size={15} />
                 </Link>
 
-                <a href="tel:08049058810" className="au-btn-ghost">
+                <a href="tel:08049058888" className="au-btn-ghost">
                   <span className="au-phone-icon">
                     <Phone size={16} />
                   </span>
-                  <span className="au-phone-number">080-49058810</span>
+                  <span className="au-phone-number">080 4905 8888</span>
                 </a>
               </div>
             </FadeIn>
@@ -737,7 +737,7 @@ export default function AboutUs() {
           </p>
 
           <p className="au-body-text">
-            At Excelcare, we believe world-class healthcare should be accessible,
+            At Excelcare, we believe specialist healthcare should be accessible,
             approachable and deeply human and that belief continues to shape every
             decision we make.
           </p>

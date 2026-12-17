@@ -2123,30 +2123,32 @@ export default function Navbar() {
 
         <div className="navbar-utility-bar">
           <div className="navbar-utility-inner">
-            <div className="navbar-emergency-box">
-              <Phone
-                className="navbar-emergency-call-icon"
-                aria-hidden="true"
-              />
+            {location.pathname === "/" && (
+              <div className="navbar-emergency-box">
+                <Phone
+                  className="navbar-emergency-call-icon"
+                  aria-hidden="true"
+                />
 
-              <span className="navbar-emergency-label">
-                24/7 Emergency:
-              </span>
-
-              <a
-                href="tel:08049058810"
-                className="navbar-emergency-number"
-                aria-label="Call ambulance"
-              >
-                <span className="navbar-emergency-number-desktop">
-                  080-49058810
+                <span className="navbar-emergency-label">
+                  24/7 Emergency:
                 </span>
 
-                <span className="navbar-emergency-number-mobile">
-                  Call Emergency
-                </span>
-              </a>
-            </div>
+                <a
+                  href="tel:08049058810"
+                  className="navbar-emergency-number"
+                  aria-label="Call ambulance"
+                >
+                  <span className="navbar-emergency-number-desktop">
+                    080 4905 8810
+                  </span>
+
+                  <span className="navbar-emergency-number-mobile">
+                    Call Emergency
+                  </span>
+                </a>
+              </div>
+            )}
 
             <div className="navbar-quick-actions">
               <a

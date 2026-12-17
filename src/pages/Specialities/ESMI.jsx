@@ -312,7 +312,7 @@ function Hero() {
               <GlassCard className="hero-stats-panel">
                 <div className="stats-grid">
                   {[
-                    [r1, v1, "1000+", "Individual ACL Reconstructions"],
+                    [r1, v1, "Arthroscopy", "Knee, Shoulder & Ankle Care"],
                     [r2, v2, "6+", "Joint Specialties Covered"],
                     [r3, v3, "4K", "HD Surgical Imaging System"],
                     [r4, v4, "1", "Dedicated Coordinator for Everything"],
@@ -600,7 +600,7 @@ const SERVICES = [
     color: C.teal,
     title: "Arthroscopy Experts",
     sub: "Modern-day Keyhole Surgery.",
-    body: "Arthroscopic and reconstructive procedures across knee, shoulder, hip, ankle and elbow. Small incisions, faster recovery, and home the same day where the procedure allows.",
+    body: "Arthroscopic and reconstructive procedures across knee, shoulder, hip, ankle and elbow. Treatment is planned individually and discharge depends on the procedure and clinical assessment.",
     img: arthroscopyImg,
   },
   {
@@ -609,7 +609,7 @@ const SERVICES = [
     color: C.gold,
     title: "Heal First, Where You Can.",
     sub: "Real options before — and alongside — surgery.",
-    body: "In-house preparation and ultrasound-guided delivery. PRP, BMAC, stem cell therapy, hyaluronic acid and prolotherapy.",
+    body: "Clinically reviewed injection and regenerative medicine options may be discussed where appropriate; suitability, benefits and risks require individual assessment.",
     img: regenerativeImg,
   },
   {
@@ -683,7 +683,7 @@ const PATHWAY = [
     step: "Repair",
     color: "#8FD9D9",
     sub: "Surgical repair",
-    body: "Advanced surgical expertise using minimally invasive techniques for precise repair and faster recovery.",
+    body: "Advanced surgical expertise using minimally invasive techniques for selected joint procedures.",
     items: ["Key-hole surgery", "Precision repair", "Proven safety standards", "Better outcomes"],
   },
   {
@@ -691,7 +691,7 @@ const PATHWAY = [
     color: C.goldPale,
     sub: "Regenerative therapies",
     body: "Advanced regenerative therapies that harness the body's natural healing to restore tissues and enhance recovery.",
-    items: ["PRP / Biologic therapies", "Tissue healing & regeneration", "Safe, natural & evidence-based", "Optimised healing"],
+    items: ["Clinically reviewed options", "Individual suitability assessment", "Ultrasound-guided care where indicated", "Guided rehabilitation"],
   },
   {
     step: "Recovery",
@@ -871,14 +871,14 @@ function Conditions() {
 
 // ─── WHY ESMI ─────────────────────────────────────────────────────────────
 const WHY = [
-  { num: "01", title: "Surgery only when you need it.", body: "We lay out every option honestly — surgery included — and let you choose. Many injuries respond beautifully to PRP, BMAC, or targeted rehab, and we'll tell you when that's the case." },
+  { num: "01", title: "Surgery only when clinically appropriate.", body: "The treating team discusses nonsurgical and surgical options, expected benefits and risks, and the choice is made after individual assessment." },
   { num: "02", title: "Your rehab is yours.", body: "No generic protocols. Our physios train directly under the surgeon and the rehab is built around your body, your sport and your timeline." },
   { num: "03", title: "Cleared by what you can do.", body: "Not by the calendar. We return you because the force plate, the dynamometer and the return-to-sport battery say you're ready — not because six weeks have passed." },
-  { num: "04", title: "A thousand ACL reconstructions.", body: "Volume that becomes expertise. Over a thousand individual ACL reconstructions by our lead surgeon — alongside the full range of arthroscopic procedures, from shoulder to ankle." },
+  { num: "04", title: "Focused arthroscopy expertise.", body: "The orthopaedic and sports medicine team provides assessment and care across knee, shoulder and other joint conditions." },
   { num: "05", title: "State-of-the-art operation theatres.", body: "Equipped with advanced surgical technology, precision imaging systems and modern infrastructure to support safe and efficient procedures." },
   { num: "06", title: "High-Definition Surgical Imaging.", body: "Latest 4K Camera System & OLED Screens for Precision Imaging and Enhanced Surgical Visualization." },
   { num: "07", title: "Excellent nursing care.", body: "Round-the-clock compassionate care with a strong focus on patient comfort, safety and wellbeing, combining clinical expertise with a personalized approach." },
-  { num: "08", title: "Premium patient suites.", body: "Experience world-class healthcare in the comfort of our premium patient suites — spacious interiors, refined amenities and a calming ambience." },
+  { num: "08", title: "Comfort-focused patient care.", body: "Supportive patient suites and coordinated care for comfort during admission and recovery." },
 ];
 
 function WhyESMI() {
@@ -926,7 +926,7 @@ const TEAM = {
       image: drAkshayImage,
       role: "Consultant Orthopaedician & Arthroscopy Surgeon",
       creds: "MS Ortho · DNB · MNAMS · Fellowships in Arthroscopy & Sports Medicine (India) and Upper Limb Arthroscopy (South Korea) · FIFA Diploma in Football Medicine · ISAKOS Member.",
-      note: "1000+ individual ACL reconstructions · Team doctor, Bengaluru FC",
+      note: "Consultant orthopaedician and sports medicine specialist",
     },
     {
       name: "Dr. Barath Suresh",
@@ -1025,7 +1025,7 @@ function Appointment() {
             </p>
             <GlassCard className="phone-card">
               <span>WhatsApp Co-ordinator</span>
-              <a href="tel:+916362496493">+91 63624 96493</a>
+              <a href="tel:08049058888">080 4905 8888</a>
             </GlassCard>
             <a className="btn btn-whatsapp" href="https://wa.me/916362496493?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20ESMI.">
               <IcoWhatsApp size={20} /> Chat on WhatsApp

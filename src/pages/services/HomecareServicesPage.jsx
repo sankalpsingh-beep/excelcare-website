@@ -135,7 +135,7 @@ function useHomecareSEO() {
           "@id": "https://www.excelcare.in/#hospital",
           name: "Excelcare Hospital",
           url: "https://www.excelcare.in/",
-          telephone: "+91-80-49058810",
+          telephone: "+91-80-49058888",
           address: {
             "@type": "PostalAddress",
             addressLocality: "Bengaluru",
@@ -306,8 +306,8 @@ export default function HomecareServicesPage() {
                 <Link to="/book-appointment" className="btn primary">
                   Request Homecare Support
                 </Link>
-                <a href="tel:08049058810" className="btn outline">
-                  Call 080 4905 8810
+                <a href="tel:08049058888" className="btn outline">
+                  Call 080 4905 8888
                 </a>
               </div>
 
@@ -437,7 +437,7 @@ export default function HomecareServicesPage() {
             </div>
             <div className="hero-actions">
               <Link to="/book-appointment" className="btn primary">Request Support</Link>
-              <a href="tel:08049058810" className="btn outline">Call Hospital</a>
+              <a href="tel:08049058888" className="btn outline">Call Hospital</a>
             </div>
           </div>
         </section>

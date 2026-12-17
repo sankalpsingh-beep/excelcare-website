@@ -538,7 +538,9 @@ export default function CareerApplication() {
             <div className="career-submit-row">
               <p>
                 By submitting this form, you confirm that
-                the information provided is accurate.
+                the information provided is accurate and that you have read the{" "}
+                <Link to="/privacy-policy">Privacy Policy</Link> and{" "}
+                <Link to="/terms-and-conditions">Terms &amp; Conditions</Link>.
               </p>
 
               <button
